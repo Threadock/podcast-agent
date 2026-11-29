@@ -1,0 +1,441 @@
+{
+  "intl": [
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Large-batch DeepSeek-v4.1-Flash on four 16 GB AMD GPUs: API accuracy at API cost",
+      "url": "https://alexselzer.com/posts/large-batch-local-inference/",
+      "snippet": "",
+      "published": "2026-11-27T15:51:57Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek has commissioned a third-party risk evaluation of V4 Pro [pdf]",
+      "url": "https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf",
+      "snippet": "",
+      "published": "2026-11-28T09:49:56Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Kimi for Science: More scientific ideas, made possible",
+      "url": "https://www.kimi.ai/news/kimi-for-science-program",
+      "snippet": "",
+      "published": "2026-11-27T12:03:11Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Indic LLMs Leaderboard: Compare Gemma, Qwen and More on Indian Languages",
+      "url": "https://indicllms.com",
+      "snippet": "",
+      "published": "2026-11-27T18:27:49Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+      "url": "https://tesseracted.com/experiments-llm-os/",
+      "snippet": "",
+      "published": "2026-11-28T00:16:59Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Anthropic sponsors 178 (133 D, 45 R) House members, which is 41%",
+      "url": "https://x.com/KimChiSpicey/status/2125775831276679216",
+      "snippet": "",
+      "published": "2026-11-27T14:21:44Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Show HN: An MCP that searches X using your own Grokbot plan",
+      "url": "https://github.com/marciob/grok-x-mcp",
+      "snippet": "",
+      "published": "2026-11-27T16:01:15Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Show HN: Built NerdBot cause I couldn't pay for Grok bot",
+      "url": "https://news.ycombinator.com/item?id=50669533",
+      "snippet": "I have been working on something of my own side product(yes it&#x27;s not major, but has most line of code) for past couple of months<p>I had encountered ai workspace odysseus, i used it for a couple ",
+      "published": "2026-11-27T17:42:40Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "snippet": "",
+      "published": "2026-11-27T19:42:25Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Meta defends AI glasses in court as Dutch groups demand ban",
+      "url": "https://nltimes.nl/2026/11/26/meta-defends-ai-glasses-court-dutch-groups-demand-ban",
+      "snippet": "",
+      "published": "2026-11-27T21:09:54Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "snippet": "",
+      "published": "2026-11-28T10:37:40Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "The need for a formally verifiable mainstream programming language",
+      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
+      "snippet": "",
+      "published": "2026-11-27T05:22:06Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "snippet": "",
+      "published": "2026-11-27T06:44:34Z",
+      "weight": 1
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "snippet": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my h",
+      "published": "2026-11-27T09:00:00-05:00",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Cost of Thanksgiving dinner went up 6% from last year",
+      "url": "https://iowacapitaldispatch.com/2026/11/26/cost-of-thanksgiving-dinner-went-up-6-from-last-year/",
+      "snippet": "",
+      "published": "2026-11-27T09:36:44Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Divegrader Rust CLI for automatic underwater photo and video color correction",
+      "url": "https://github.com/quenode/Divegrader/",
+      "snippet": "",
+      "published": "2026-11-27T12:46:42Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "US Air Force's cloud computing platform hacked",
+      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "snippet": "",
+      "published": "2026-11-27T12:54:11Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "I Went Full Kardashian",
+      "url": "https://www.theatlantic.com/health/2026/11/kardashian-products-week/689363/",
+      "snippet": "",
+      "published": "2026-11-27T16:39:18Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "From Here to Xfinity",
+      "url": "https://davebarry.substack.com/p/from-here-to-xfinity",
+      "snippet": "",
+      "published": "2026-11-27T17:07:08Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Kim Jong Un returned Trump's letter unopened",
+      "url": "https://www.independent.co.uk/bulletin/news/kim-jong-un-trump-outreach-b3089662.html",
+      "snippet": "",
+      "published": "2026-11-27T17:33:48Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "snippet": "",
+      "published": "2026-11-27T17:45:31Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/",
+      "snippet": "",
+      "published": "2026-11-27T18:31:40Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "A free gross-to-net salary calculator for Italy (RAL to netto)",
+      "url": "https://calcolonettostipendio.com/",
+      "snippet": "",
+      "published": "2026-11-27T22:41:04Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "snippet": "",
+      "published": "2026-11-28T01:32:56Z",
+      "weight": 1
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot",
+      "published": "2026-11-28T13:54:58-05:00",
+      "weight": 1
+    }
+  ],
+  "cn": [
+    {
+      "source": "36氪",
+      "title": "9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化",
+      "url": "https://36kr.com/p/4088718976268932?f=rss",
+      "snippet": "<h2><strong>今日热点导览</strong></h2>\n  <p>晒与LVMH老板合影引发“谈收购”猜测，山下有松创始人回应</p>\n  <p>丰田汽车全球销量连续第九个月下滑，中国市场跌势加剧</p>\n  <p>爱马仕部分二手包价格暴跌</p>\n  <p>韩国高考作弊��处量激增，涉智能设备案件增至去年3.6倍</p>\n  <p>取消大小周后调整日工作时长、降薪，遭员工抵制？海康威视回",
+      "published": "2026-11-28 09:07:21  +0800",
+      "weight": 10
+    },
+    {
+      "source": "雷锋网",
+      "title": "千问辟谣：周昊离职不实，将起诉自媒体\"Top华人科创社\"",
+      "url": "https://www.leiphone.com/category/industrynews/CFGZPziprklwXuQw.html",
+      "snippet": "<p>11月27日，针对自媒体&quot;Top华人科创社&quot;当日发布的《Qwen 后训练负责人周浩离职》一文，千问大模型官方回应称：内容纯属造谣，并将起诉追究其法律责任。</p><p><br /></p><p>千问指出，该文章不仅杜撰事实，连当事人姓名都写错——被涉及人员实为&quot;周昊&quot;，而非文中所称&quot;周浩&quot;。千问称，近期针对Qwen大模型团队的不实信",
+      "published": "Fri, 27 Nov 2026 13:52:00 +0800",
+      "weight": 7
+    },
+    {
+      "source": "雷锋网",
+      "title": "OpenAI、Anthropic 内部出现分歧：AI 能力增长太快，模型隐藏行为，监测开始系统失灵？",
+      "url": "https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html",
+      "snippet": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261127/6b093cbb909df.j",
+      "published": "Fri, 27 Nov 2026 16:18:00 +0800",
+      "weight": 6
+    },
+    {
+      "source": "雷锋网",
+      "title": "Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍，回滚比例下降超 40%",
+      "url": "https://www.leiphone.com/category/ai/iWUKWuRp4AmJ6dZE.html",
+      "snippet": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261127/6b0941d7378c6.j",
+      "published": "Fri, 27 Nov 2026 16:41:00 +0800",
+      "weight": 6
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
+      "url": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Fri, 27 Nov 2026 19:56:26 GMT",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "snippet": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+      "published": "Sat, 28 Nov 2026 05:54:46 +0000",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+      "url": "https://www.qbitai.com/2026/11/513463.html",
+      "snippet": "为了证明黎曼猜想，他已经准备了十几年",
+      "published": "Sat, 28 Nov 2026 12:25:48 +0000",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "snippet": "这还只是热身",
+      "published": "Sat, 28 Nov 2026 12:53:02 +0000",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "snippet": "这两天转投Gemini的有福了！",
+      "published": "Sat, 28 Nov 2026 14:29:15 +0000",
+      "weight": 6
+    },
+    {
+      "source": "钛媒体",
+      "title": "【数智周报】  黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
+      "url": "https://www.tmtpost.com/8221485.html",
+      "snippet": "（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请",
+      "published": "Sat, 28 Nov 2026 18:37:58 +0800",
+      "weight": 6
+    },
+    {
+      "source": "掘金",
+      "title": "GitHub热榜上手｜Claude Code Game Studios：49个AI代理的独立游戏工作室",
+      "url": "https://juejin.cn/post/7712995064620646415",
+      "snippet": "把 Claude Code 变成一支完整游戏开发团队：49 个 AI 代理、72 个工作流技能，按真实工作室层级协作，从策划到交付一条龙。",
+      "published": "Sat, 28 Nov 2026 21:28:47 GMT",
+      "weight": 6
+    },
+    {
+      "source": "36氪",
+      "title": "水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发",
+      "url": "https://36kr.com/p/4081887385817988?f=rss",
+      "snippet": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI技术研发、船级社认证及行业标准建设，同时推进近海世界模型的前沿探索。</p>\n  <p>本轮融资完成后，叠加此前种子轮",
+      "published": "2026-11-28 10:00:00  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "融资数百万美金，未来序列想让人人拥有自己的AI互动游戏",
+      "url": "https://36kr.com/p/4089194455513731?f=rss",
+      "snippet": "<p><strong>文｜赵芮</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>9月，抖音游戏平台上一款关于“大女主逆袭”的互动影游《遥知春雪》，在两周内吸引了120多万名玩家体验。</p>\n  <p>游戏出自一名刚毕业的女生。她没有游戏开发背景，平时喜欢写小说。借助未来序列的AI互动内容创作工具NEX，她把自己写的小说变成了一部可以玩的互动影",
+      "published": "2026-11-28 17:05:32  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+      "url": "https://36kr.com/p/4089197345421957?f=rss",
+      "snippet": "<p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_c5d1adcf6562412e8c694c99ea442fa1@6425360_oswg47064oswg1080oswg720_img_000?x-oss-process=image/format,jpg/",
+      "published": "2026-11-28 17:10:20  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "中信证券：中资境外融资市场或加速结构重塑，信用定价主线亦将随产业发展重心的转移持续演变",
+      "url": "https://36kr.com/newsflashes/4088987869854082?f=rss",
+      "snippet": "36氪获悉，中信证券研报称，中国产业发展步入动能切换的深水区，信用市场同步呈现鲜明对照：一边是地产及城投主体债务滚续受到舆情扰动，另一边是中资科创企业资本开支维持高位且离岸债券融资持续放量。产业投资重心的转移带动融资格局调整，并进一步映射至中资企业的境外债券市场，科技类融资正逐步接替传统基地类融资。随着地产债存量占比逐步下降，相较历次地产舆情事件，本轮信用事件对中资美元债整体市场的扰动及跨行业扩散",
+      "published": "2026-11-28 17:24:21  +0800",
+      "weight": 5
+    },
+    {
+      "source": "雷锋网",
+      "title": "独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资",
+      "url": "https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html",
+      "snippet": "<p>雷峰网·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。</p><p>润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。</p><p>据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺水环境下的个人清洁日用场景。</",
+      "published": "Sat, 28 Nov 2026 03:06:00 +0800",
+      "weight": 5
+    },
+    {
+      "source": "雷锋网",
+      "title": "独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资",
+      "url": "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html",
+      "snippet": "<p>“AI算力的成本中心正在从‘计算’转向‘连接’。”</p><p>雷峰网·鲸犀独家获悉，MicroLED 高速光互连芯片与光引擎研发商「闪科光联」近日完成数千万元人民币天使轮融资。</p><p>种子轮由励石创投独家投资，天使轮由商汤国香、长石资本、厚雪资本联合领投，险峰长青（K2）、磐霖资本、小苗朗程、柯熙创投等多家产业基金共同跟投。</p><p>鲸犀进一步获悉，闪科光联成立于 2026 年 ",
+      "published": "Sat, 28 Nov 2026 03:14:00 +0800",
+      "weight": 5
+    },
+    {
+      "source": "量子位",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "snippet": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "published": "Sat, 28 Nov 2026 14:38:56 +0000",
+      "weight": 5
+    },
+    {
+      "source": "199IT",
+      "title": "2020年-2026年9月全球游戏行业初创企业融资交易量（附原数据表） ​​​",
+      "url": "http://www.199it.com/archives/1866464.html",
+      "snippet": "2020年-2026年9月全球游戏行业初创企业融资交易量（附原数据表） ​​​",
+      "published": "Sat, 28 Nov 2026 17:04:02 +0000",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "问界入局换电，已立项换电版问界M6｜36氪独家",
+      "url": "https://36kr.com/p/4087730299894153?f=rss",
+      "snippet": "<p>36氪从多位产业人士处了解到，高端自主品牌问界将入局换电，已经立项了换电版问界M6。另有接近问界的行业人士表示，赛力斯的初步想法是，依托宁德时代的换电体系开发换电车型，双方正在洽谈更具体的合作模式。</p>\n  <p>问界是华为与赛力斯，依托鸿蒙智行模式打造的高端自主汽车品牌，也是鸿蒙智行品牌的销量支柱。如今它入局换电，可能产生多重影响。</p>\n  <p>通过换电，问界M6的起售价将大幅下",
+      "published": "2026-11-27 16:15:09  +0800",
+      "weight": 4
+    },
+    {
+      "source": "36氪",
+      "title": "52款产品入选，WISE2026年度「焦点」产品重磅发布",
+      "url": "https://36kr.com/p/4089391855991424?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_54f365f2162a4d75813cc96a2b03e682@5679941_oswg4145843oswg903oswg9243_img_000?x-oss-process=image/format,jpg/interlace,1\" /",
+      "published": "2026-11-28 22:01:15  +0800",
+      "weight": 4
+    },
+    {
+      "source": "雷锋网",
+      "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+      "url": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
+      "snippet": "<p><strong>一个AI应用从想法到落地，往往要跨过不少门槛：</strong>从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。</p><p><br /></p><p>但对很多企业和开发者来说，这些环节往往分散在不同的平台和系统中：开发环境需要反复配置，数据需要在集群之间迁移，训练任务需要协调资源，模",
+      "published": "Sat, 28 Nov 2026 10:40:00 +0800",
+      "weight": 4
+    },
+    {
+      "source": "钛媒体",
+      "title": "有人进门就点名宁德时代，有人甩出5亿欧元清单，309家海外采购团挤爆深圳",
+      "url": "https://www.tmtpost.com/8221377.html",
+      "snippet": "光储充出海买家多极化，但各地采购逻辑分化，中国企业须匹配差异化能力而非仅追求订单量。",
+      "published": "Sat, 28 Nov 2026 20:40:28 +0800",
+      "weight": 4
+    },
+    {
+      "source": "36氪",
+      "title": "中泰聚能CTO彭小舟：一台机器人，两班倒价值 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4087739263072896?f=rss",
+      "snippet": "<p>机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。</p>\n  <p>这场分会场的与众不同之处，在于它聊的不是技术",
+      "published": "2026-11-27 16:27:23  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "科氪 | 安顿两产品获第二类医疗器械注册证 研发与质量管理取得新进展",
+      "url": "https://36kr.com/p/4087822319860353?f=rss",
+      "snippet": "<p>近日，安顿旗下子公司北京雪扬科技有限公司的相关产品——腕式脉搏血氧仪、可穿戴式心电记录仪，经北京市药品监督管理局批准，正式取得第二类医疗器械注册证。两项产品于2026年11月21日获批，注册证编号分别为京械注准20262070457、京械注准20262070458。</p>\n  <p>此次双证获批，意味着安顿在脉搏血氧监测、心电数据采集方向的相关产品通过了医疗器械注册审评，也是其专业研发能力",
+      "published": "2026-11-27 18:02:32  +0800",
+      "weight": 1
+    }
+  ],
+  "source_stats": {
+    "OpenAI-News": 0,
+    "Google-AI-Blog": 0,
+    "TheVerge-AI": 2,
+    "TechReview-AI": 0,
+    "LastWeekInAI": 0,
+    "MarkTechPost": 3,
+    "SebastianRaschka": 0,
+    "TheGradient": 0,
+    "HuggingFace-Blog": 0,
+    "HackerNews": 0,
+    "HackerNews-DeepSeek": 3,
+    "HackerNews-Kimi": 8,
+    "HackerNews-Qwen": 8,
+    "HackerNews-Grok": 8,
+    "HackerNews-xAI": 8,
+    "ArXiv-cs.AI": 0,
+    "量子位": 10,
+    "雷锋网": 15,
+    "钛媒体": 15,
+    "36氪": 15,
+    "InfoQ中文": 15,
+    "掘金": 15,
+    "199IT": 8
+  },
+  "dedup": {
+    "intl": {
+      "before": 40,
+      "after": 36
+    },
+    "cn": {
+      "before": 93,
+      "after": 91
+    }
+  }
+}
