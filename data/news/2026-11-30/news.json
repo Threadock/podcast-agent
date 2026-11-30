@@ -1,0 +1,441 @@
+{
+  "intl": [
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek has commissioned a third-party risk evaluation of V4 Pro [pdf]",
+      "url": "https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf",
+      "snippet": "",
+      "published": "2026-11-28T09:49:56Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Run DeepSeek v4.1 1017 Flash(2-bit) on a single 80GB VRAM GPU at 100 tok/s",
+      "url": "https://github.com/Tensward/tensward/tree/main/examples/deepseek-v4.1-flash-h100",
+      "snippet": "",
+      "published": "2026-11-29T22:18:10Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Bare metal bootable Qwen3-0.6B inference in pure x86-64 assembly",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "snippet": "",
+      "published": "2026-11-29T06:50:30Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Jailbroken Hermes Agent Using DeepSeek Model Enables European Data-Theft Spree",
+      "url": "https://epyhia.com/jailbroken-hermes-agent-using-deepseek-model-enables-nine-day-european",
+      "snippet": "",
+      "published": "2026-11-29T14:14:22Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "snippet": "",
+      "published": "2026-11-28T10:37:40Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Why does Claude have a 4 hour limit?",
+      "url": "https://news.ycombinator.com/item?id=50687151",
+      "snippet": "Claude has both a 4 hour limit and a weekly limit. Surely the weekly limit is enough?",
+      "published": "2026-11-29T12:01:46Z",
+      "weight": 6
+    },
+    {
+      "source": "MarkTechPost",
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "snippet": "<p>LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426",
+      "published": "Sun, 29 Nov 2026 05:22:39 +0000",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "snippet": "",
+      "published": "2026-11-28T01:32:56Z",
+      "weight": 1
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot",
+      "published": "2026-11-28T13:54:58-05:00",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "snippet": "",
+      "published": "2026-11-28T14:09:39Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Russian Orthodox Church Patriarch Kirill Calls on Christians to Tame AI",
+      "url": "https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/",
+      "snippet": "",
+      "published": "2026-11-28T14:53:00Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Tuffcode open source harness remembers what you do – Memory and Council",
+      "url": "https://news.ycombinator.com/item?id=50680216",
+      "snippet": "We have made Tuffcode. I used to keep switching between two or three harnesses every time because I liked one thing in one harness, in one harness, and another feature in another harness.<p>I wanted s",
+      "published": "2026-11-28T17:57:57Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "ChatGPT plugin: Podcast Search and Transcription",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6aecd9304b88819193ae95e7f9bcd92b",
+      "snippet": "",
+      "published": "2026-11-28T23:59:14Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Armed neighbor of school tests limits of Montana's lenient gun laws",
+      "url": "https://www.washingtonpost.com/nation/2026/11/28/armed-man-patrolling-next-elementary-school-tests-montanas-gun-tolerance/",
+      "snippet": "",
+      "published": "2026-11-29T00:13:48Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Understanding HTTP Status Codes",
+      "url": "https://www.youtube.com/watch?v=xPie3BrQvGw",
+      "snippet": "",
+      "published": "2026-11-29T00:50:22Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/",
+      "snippet": "",
+      "published": "2026-11-29T01:10:45Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "snippet": "",
+      "published": "2026-11-29T01:14:32Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Data centers paid only 38% of the infrastructure costs linked to their growth",
+      "url": "https://www.planetizen.com/news/2026/11/138950-data-centers-need-power-lower-income-rural-residents-pay-price?hl=en-US",
+      "snippet": "",
+      "published": "2026-11-29T01:36:01Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "snippet": "",
+      "published": "2026-11-29T02:49:46Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "snippet": "I just ran into this when I posted a &quot;Show HN&quot; and tried replying to some comments. I was using AI to help me draft replies, and dang let me know that this is completely banned on HN. If you",
+      "published": "2026-11-29T04:43:45Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "snippet": "",
+      "published": "2026-11-29T08:37:49Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Groove MIDI Dataset: 13.6 hours of MIDI and audio of human drumming(2019)",
+      "url": "https://magenta.withgoogle.com/datasets/groove",
+      "snippet": "",
+      "published": "2026-11-29T12:01:51Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Built to Whisper, EVs Look to Mimic the Growl of Gas Engines",
+      "url": "https://www.nytimes.com/2026/11/23/business/evs-electric-engine-sounds.html",
+      "snippet": "",
+      "published": "2026-11-29T15:04:37Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews",
+      "title": "Would you pay for a trip planner now that LLMs are free?",
+      "url": "https://news.ycombinator.com/item?id=50688978",
+      "snippet": "LLMs give you a decent day trips for free. So I am trying if anyone would still pay for a trip planner, or this only works as a free tool.\nWhen I used AI planners on real trips, they break on the deta",
+      "published": "2026-11-29T15:42:02Z",
+      "weight": 1
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "snippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i",
+      "published": "2026-11-29T16:43:48-05:00",
+      "weight": 1
+    }
+  ],
+  "cn": [
+    {
+      "source": "36氪",
+      "title": "9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化",
+      "url": "https://36kr.com/p/4088718976268932?f=rss",
+      "snippet": "<h2><strong>今日热点导览</strong></h2>\n  <p>晒与LVMH老板合影引发“谈收购”猜测，山下有松创始人回应</p>\n  <p>丰田汽车全球销量连续第九个月下滑，中国市场跌势加剧</p>\n  <p>爱马仕部分二手包价格暴跌</p>\n  <p>韩国高考作弊查处量激增，涉智能设备案件增至去年3.6倍</p>\n  <p>取消大小周后调整日工作时长、降薪，遭员工抵制？海康威视回应",
+      "published": "2026-11-28 09:07:21  +0800",
+      "weight": 10
+    },
+    {
+      "source": "钛媒体",
+      "title": "字节三个男人，盘出两张豆包脸",
+      "url": "https://www.tmtpost.com/8221798.html",
+      "snippet": "既要严肃，又要活泼",
+      "published": "Sun, 29 Nov 2026 16:08:43 +0800",
+      "weight": 7
+    },
+    {
+      "source": "量子位",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "snippet": "这两天转投Gemini的有福了！",
+      "published": "Sat, 28 Nov 2026 14:29:15 +0000",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "snippet": "马斯克：亟需反内鬼机制",
+      "published": "Sun, 29 Nov 2026 03:30:12 +0000",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "snippet": "怕是要被Claude给搅黄了",
+      "published": "Sun, 29 Nov 2026 04:20:03 +0000",
+      "weight": 6
+    },
+    {
+      "source": "36氪",
+      "title": "水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发",
+      "url": "https://36kr.com/p/4081887385817988?f=rss",
+      "snippet": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI技术研发、船级社认证及行业标准建设，同时推进近海世界模型的前沿探索。</p>\n  <p>本轮融资完成后，叠加此前种子轮",
+      "published": "2026-11-28 10:00:00  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "融资数百万美金，未来序列想让人人拥有自己的AI互动游戏",
+      "url": "https://36kr.com/p/4089194455513731?f=rss",
+      "snippet": "<p><strong>文｜赵芮</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>9月，抖音游戏平台上一款关于“大女主逆袭”的互动影游《遥知春雪》，在两周内吸引了120多万名玩家体验。</p>\n  <p>游戏出自一名刚毕业的女生。她没有游戏开发背景，平时喜欢写小说。借助未来序列的AI互动内容创作工具NEX，她把自己写的小说变成了一部可以玩的互动影",
+      "published": "2026-11-28 17:05:32  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+      "url": "https://36kr.com/p/4089197345421957?f=rss",
+      "snippet": "<p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_c5d1adcf6562412e8c694c99ea442fa1@6425360_oswg47064oswg1080oswg720_img_000?x-oss-process=image/format,jpg/",
+      "published": "2026-11-28 17:10:20  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+      "url": "https://36kr.com/p/4090559552748169?f=rss",
+      "snippet": "<p>作者&nbsp;|&nbsp;邱晓芬</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来</p>\n  <p>硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。</p>\n  <p>自2024年成立以来，「影微",
+      "published": "2026-11-29 16:13:37  +0800",
+      "weight": 5
+    },
+    {
+      "source": "钛媒体",
+      "title": "【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速",
+      "url": "https://www.tmtpost.com/8221967.html",
+      "snippet": "娃哈哈下沙基地多条生产线暂停；OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作；国常会定调后，资本市场持续回暖有望获支撑；中国加快构建汽车行业智能制造标准体系；央行：研究建立在特定情景下向非银机构提供流动性的机制性安排，发挥好两项支持资本市场的货币政策工具作用；今年以来沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元；港股IPO全年募资料超4300亿港元，“A+",
+      "published": "Mon, 30 Nov 2026 07:20:00 +0800",
+      "weight": 5
+    },
+    {
+      "source": "量子位",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "snippet": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "published": "Sat, 28 Nov 2026 14:38:56 +0000",
+      "weight": 5
+    },
+    {
+      "source": "199IT",
+      "title": "Adobe：2026年感恩节美国线上消费额71亿美元，同比增长10.4%",
+      "url": "http://www.199it.com/archives/1866531.html",
+      "snippet": "据The Next Web报道，Adobe数据显示，2026年感恩节美国线上消费71亿美元，同比增长10.4%；AI服务带来流量同比翻倍，但AI代理交易仅占全球电商笔数0.4%、金额0.2%。Visa测试中42.8%的AI购物任务失败。",
+      "published": "Sun, 29 Nov 2026 10:57:50 +0000",
+      "weight": 5
+    },
+    {
+      "source": "钛媒体",
+      "title": "估值6.5亿，砸钱开线下大店，馥郁满铺能成为下一个伊索吗？",
+      "url": "https://www.tmtpost.com/8221648.html",
+      "snippet": "线上失速、小样救场，馥郁满铺的慢生意。",
+      "published": "Sun, 29 Nov 2026 12:09:25 +0800",
+      "weight": 5
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Sun, 29 Nov 2026 21:52:37 GMT",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "52款产品入选，WISE2026年度「焦点」产品重磅发布",
+      "url": "https://36kr.com/p/4089391855991424?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_54f365f2162a4d75813cc96a2b03e682@5679941_oswg4145843oswg903oswg9243_img_000?x-oss-process=image/format,jpg/interlace,1\" /",
+      "published": "2026-11-28 22:01:15  +0800",
+      "weight": 4
+    },
+    {
+      "source": "雷锋网",
+      "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+      "url": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
+      "snippet": "<p><strong>一个AI应用从想法到落地，往往要跨过不少门槛：</strong>从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。</p><p><br /></p><p>但对很多企业和开发者来说，这些环节往往分散在不同的平台和系统中：开发环境需要反复配置，数据需要在集群之间迁移，训练任务需要协调资源，模",
+      "published": "Sat, 28 Nov 2026 10:40:00 +0800",
+      "weight": 4
+    },
+    {
+      "source": "36氪",
+      "title": "鸿鹄未来能源联合创始人&CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4089044870003074?f=rss",
+      "snippet": "<p>2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。</p>\n  <p>今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐",
+      "published": "2026-11-28 14:31:49  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "把增长做实：餐饮商家的经营链路正在被重写",
+      "url": "https://36kr.com/p/4089146976909959?f=rss",
+      "snippet": "<p>餐饮增长的确定性，来自商家把每次成交留下的经验，变成下一次上新、开店和吸引顾客的能力。&nbsp;</p>\n  <p>餐饮商家熟悉的生意，正在增加新的做法。</p>\n  <p>顾客可以先在手机上认识一道菜，再决定去哪家店；门店也可以在开业前，通过预售了解周边需求。原本要等到顾客进门才能得到的部分反馈，如今来得更早了。</p>\n  <p>经营的主动权，开始体现在这些日常判断里。商家能够更早地决",
+      "published": "2026-11-28 16:20:07  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
+      "url": "https://36kr.com/p/4091496292416134?f=rss",
+      "snippet": "<h2>今日热点导览</h2>\n  <p>月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相</p>\n  <p>马斯克：SpaceX未来市值将达128000000000000000000美元</p>\n  <p>董明珠曾坦言骂员工并无恶意，是因为觉得他笨</p>\n  <p>愤怒的小鸟重新上架AppStore，并开启全平台预约</p>\n  <p>品胜召回近1.2万个充电宝，涉及",
+      "published": "2026-11-30 08:07:32  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "十余家轮胎企业集体提价，行业盈利修复趋势明确",
+      "url": "https://36kr.com/newsflashes/4091503984540040?f=rss",
+      "snippet": "据轮胎报报道，12月1日，轮胎行业将迎来2026年又一轮大规模集体涨价的高潮：三角、金宇、优盛、建新、中策、正新、赛轮、玲珑、双星、贵州、永盛、昊华等十余家企业涨价函同日生效，涨幅集中在2%—5%，部分品类最高达10%。更值得警惕的是，三角轮胎在函中罕见预告：不排除2027年1月继续涨价的可能——涨价潮或将跨年延续。中泰证券表示，轮胎行业三季度盈利触底，原材料价格趋势分化：天然橡胶与合成胶结束深度",
+      "published": "2026-11-30 08:13:04  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "华泰证券：市场情绪修复，后续进一步反弹可期",
+      "url": "https://36kr.com/newsflashes/4091505594136967?f=rss",
+      "snippet": "36氪获悉，华泰证券研报称，上周主要股指多数录得上涨，市场成交重回两万亿元。在稳市政策接续落地且力度加码下，政策底部显现。短期流动性压力有所缓解，市场情绪修复，后续进一步反弹可期。向后看，尾部风险缓和下，春季行情能否前置，关注中央经济工作会议能否改善内需预期、海外AI盈利预期能否企稳，以及12月FOMC对后续利率路径的指引。中期反转仍需基本面改善验证。配置上，沿超跌反弹思路择优布局国产半导体设备、",
+      "published": "2026-11-30 08:14:43  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "创业板人工智能ETF领涨，资金加仓核心宽基品种",
+      "url": "https://36kr.com/newsflashes/4091506049579397?f=rss",
+      "snippet": "上周（11月23日至11月27日）ETF市场中，人工智能、算力、通信等主题产品表现亮眼，创业板人工智能ETF包揽涨幅榜前列，养殖、红利价值等主题产品有所回调。资金大举加仓沪深300、中证1000、科创50等核心宽基ETF，债券ETF遭遇资金流出。多家基金公司认为，多重因素提振市场信心，本轮反弹能否持续，仍需跟踪政策落地与海外数据变化。（中证报）",
+      "published": "2026-11-30 08:15:11  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "中信证券：算力行业高景气，AI材料持续迭代",
+      "url": "https://36kr.com/newsflashes/4091508596210313?f=rss",
+      "snippet": "36氪获悉，中信证券研报称，算力行业维持高景气，中信证券认为技术迭代为中长期的核心方向，AI硬件端建议关注覆铜板和热管理方向。覆铜板材料领域推荐技术领先、份额提升的树脂及硅微粉龙头企业；热管理材料领域推荐液冷、金刚石材料以及TIM材料相关的龙头企业。",
+      "published": "2026-11-30 08:17:46  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "中信证券：预计2027年国产芯片将满足更多大型模型的训练和推理需求",
+      "url": "https://36kr.com/newsflashes/4091511082908036?f=rss",
+      "snippet": "36氪获悉，中信证券研报称，当前，市场对于国产大模型的分歧持续加大，主要是受外部算力链扰动、海外模型技术瓶颈及国内新模型发布放缓影响。但产业逻辑依旧支撑，一方面，预计12月起新一代国产模型将加速发布；另一方面，国模配国芯预计将加快迭代，预计2027年国产芯片将满足更多大型模型的训练和推理需求。叠加当前国模公司估值水平，对板块中期表现保持乐观态度。",
+      "published": "2026-11-30 08:20:18  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "韩国金融服务委员会将讨论扩大股市稳定基金规模",
+      "url": "https://36kr.com/newsflashes/4091520838187651?f=rss",
+      "snippet": "11月30日，据报道，韩国金融服务委员会（FSC）一名官员在电话中表示，该委员会将于周一与金融业领袖举行会议，讨论扩大韩国股市稳定基金的规模。（界面）",
+      "published": "2026-11-30 08:30:13  +0800",
+      "weight": 1
+    }
+  ],
+  "source_stats": {
+    "OpenAI-News": 0,
+    "Google-AI-Blog": 0,
+    "TheVerge-AI": 2,
+    "TechReview-AI": 0,
+    "LastWeekInAI": 0,
+    "MarkTechPost": 2,
+    "SebastianRaschka": 0,
+    "TheGradient": 0,
+    "HuggingFace-Blog": 0,
+    "HackerNews": 3,
+    "HackerNews-DeepSeek": 5,
+    "HackerNews-Kimi": 8,
+    "HackerNews-Qwen": 8,
+    "HackerNews-Grok": 8,
+    "HackerNews-xAI": 8,
+    "ArXiv-cs.AI": 0,
+    "量子位": 10,
+    "雷锋网": 1,
+    "钛媒体": 15,
+    "36氪": 15,
+    "InfoQ中文": 11,
+    "掘金": 15,
+    "199IT": 15
+  },
+  "dedup": {
+    "intl": {
+      "before": 44,
+      "after": 39
+    },
+    "cn": {
+      "before": 82,
+      "after": 79
+    }
+  }
+}
