@@ -1,0 +1,441 @@
+{
+  "intl": [
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Ryzen AI Max+ Pro 495 192GB: Qwen Q6,249K Context Benchmark,ROCm and Mem Results",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/84",
+      "snippet": "",
+      "published": "2026-11-30T09:32:34Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek Cuts Flash API Prices by 60% as the Fight for Developers Intensifies",
+      "url": "https://chinabizinsider.com/deepseek-cuts-flash-api-prices-by-60-as-the-fight-for-developers-intensifies/",
+      "snippet": "",
+      "published": "2026-12-01T19:01:44Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+      "snippet": "",
+      "published": "2026-11-30T15:44:04Z",
+      "weight": 9
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "snippet": "",
+      "published": "2026-11-30T07:37:50Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Running Qwen3 30B model on a 1987 Toshiba laptop",
+      "url": "https://kw.gl/posts/kilomind/",
+      "snippet": "",
+      "published": "2026-11-30T12:45:34Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "A single neuron can drive refusals in multimodal Qwen",
+      "url": "https://viktorkrapivin.com/blog/qwen-single-channel",
+      "snippet": "",
+      "published": "2026-11-30T17:59:57Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Arete-27B: Qwen3.8-27B Post-Trained to Reinforce Western Values",
+      "url": "https://nousresearch.com/arete",
+      "snippet": "",
+      "published": "2026-12-01T07:11:41Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek real world data on Ascend-950DT compared to Nvidia Blackwell",
+      "url": "https://twitter.com/tphuang/status/2127752857952620561",
+      "snippet": "",
+      "published": "2026-12-01T14:37:15Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DSH for Android – Native Kotlin/Compose Client for DeepSeek Harness (2.8 MB)",
+      "url": "https://github.com/bekov001/dsh-android",
+      "snippet": "",
+      "published": "2026-12-01T14:55:22Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "One Claude model retires 30 Nov; two Gemini IDs silently change models 1 Dec",
+      "url": "https://deepsweep.ai/blog/ai-model-retirements-november-december-2026",
+      "snippet": "",
+      "published": "2026-11-30T08:10:25Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Show HN: Prism – open-source, Rust-based alternative for Grok Bot/OpenClaw",
+      "url": "https://github.com/Mirantis/prism",
+      "snippet": "",
+      "published": "2026-11-30T13:28:48Z",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "snippet": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the count",
+      "published": "2026-11-30T14:14:07-05:00",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "snippet": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. T",
+      "published": "2026-11-30T18:06:28-05:00",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Grok Build Instead of Cursor",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "snippet": "",
+      "published": "2026-11-30T18:38:18Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "It seems a Gemini ban might not be limited to just Gemini",
+      "url": "https://flaviocopes.com/google-ai-account-bans/",
+      "snippet": "",
+      "published": "2026-12-01T08:57:09Z",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "snippet": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlinin",
+      "published": "2026-12-01T15:45:10-05:00",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "snippet": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an in",
+      "published": "2026-12-01T16:07:43-05:00",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "snippet": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a po",
+      "published": "2026-12-01T17:15:33-05:00",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Groktimus: A real-time computer use model jointly developed by SpaceX and Tesla",
+      "url": "https://twitter.com/TeslaSI/status/2127839462671720813",
+      "snippet": "",
+      "published": "2026-12-01T19:46:47Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Groktimus playing the new season of Diablo",
+      "url": "https://x.com/i/broadcasts/2ybpzvlpKYJlnP",
+      "snippet": "",
+      "published": "2026-12-01T20:16:19Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Dont expect the same of Bob as you get from Grok",
+      "url": "https://zamar-roura.com/posts/dont-expect-claudio-to-be-claude",
+      "snippet": "",
+      "published": "2026-12-01T22:34:48Z",
+      "weight": 6
+    },
+    {
+      "source": "MarkTechPost",
+      "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+      "url": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+      "snippet": "<p>Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built",
+      "published": "Tue, 01 Dec 2026 06:15:49 +0000",
+      "weight": 6
+    },
+    {
+      "source": "TechReview-AI",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "snippet": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, whi",
+      "published": "Tue, 01 Dec 2026 10:25:16 +0000",
+      "weight": 6
+    },
+    {
+      "source": "OpenAI-News",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "snippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "snippet": "",
+      "published": "2026-11-30T12:56:40Z",
+      "weight": 1
+    }
+  ],
+  "cn": [
+    {
+      "source": "雷锋网",
+      "title": "豆包工作独家接入即梦插件，上下文直接调用，视听创作全流程更顺畅",
+      "url": "https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html",
+      "snippet": "<p>11月30日，豆包工作官宣独家接入“即梦插件”与“即梦短剧创作插件”。用户在豆包工作中处理文档、剧本及参考资料时，无需再将素材跨软件迁移，即可直接复用本地素材并结合对话上下文，调用即梦 Web 端的专业影视创作能力与即梦短剧工作室的成熟工作流，登录即梦团队版还支持积分共享与项目互通。</p><p><img src=\"https://static.leiphone.com/uploads/ne",
+      "published": "Tue, 01 Dec 2026 15:11:00 +0800",
+      "weight": 7
+    },
+    {
+      "source": "量子位",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "snippet": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "published": "Tue, 01 Dec 2026 04:01:15 +0000",
+      "weight": 6
+    },
+    {
+      "source": "掘金",
+      "title": "灰度进行到一半，撞见 Gemini 4 的思考摘要器漏了馅",
+      "url": "https://juejin.cn/post/7714231126563045414",
+      "snippet": "Charles Bine 在试用 Gemini 4 Neon 时，问了一句音响站 Sweetwater 会不会随单送糖，思考摘要里却出现了数据库延迟和端口绑定失败。他翻了本地 12899 条思考记录，",
+      "published": "Tue, 01 Dec 2026 22:43:40 GMT",
+      "weight": 6
+    },
+    {
+      "source": "掘金",
+      "title": "OpenAI 给 ChatGPT 装了个钱包：智能体替你下单，交易入口又变了一次",
+      "url": "https://juejin.cn/post/7714365311848726547",
+      "snippet": "OpenAI 给 ChatGPT 装了个钱包：智能体替你下单，交易入口又变了一次 一条消息的重量 OpenAI 在 ChatGPT 里加了一个叫 ChatGPT Wallet 的支付功能，核心卖点是「让智能体帮你购物」。",
+      "published": "Tue, 01 Dec 2026 22:52:53 GMT",
+      "weight": 6
+    },
+    {
+      "source": "钛媒体",
+      "title": "10家公司才拿到12亿，脑机企业如何活到下一个融资节点？",
+      "url": "https://www.tmtpost.com/8223545.html",
+      "snippet": "又掀一波融资热潮",
+      "published": "Tue, 01 Dec 2026 18:01:08 +0800",
+      "weight": 5
+    },
+    {
+      "source": "钛媒体",
+      "title": "HALI BUTTONS 宣布完成近千万美元天使轮融资",
+      "url": "https://www.tmtpost.com/8224096.html",
+      "snippet": "本轮由源一资本、真知创投和 MULAN VENTURES 三家机构领投",
+      "published": "Tue, 01 Dec 2026 18:05:20 +0800",
+      "weight": 5
+    },
+    {
+      "source": "钛媒体",
+      "title": "一场国资体系内的资产迁徙：亏损的广百股份欲掏10.67亿元收控股股东资产 | 并购一线",
+      "url": "https://www.tmtpost.com/8224491.html",
+      "snippet": "广州国资文旅商贸板块梳理提速",
+      "published": "Tue, 01 Dec 2026 19:18:24 +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "太空算力爆火一年：从哪里来，要到哪里去 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4093547699208713?f=rss",
+      "snippet": "<p>2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。</p>\n  <p>今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐",
+      "published": "2026-12-01 18:56:01  +0800",
+      "weight": 4
+    },
+    {
+      "source": "量子位",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "snippet": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "published": "Tue, 01 Dec 2026 03:45:57 +0000",
+      "weight": 4
+    },
+    {
+      "source": "雷锋网",
+      "title": "独家丨前地平线、爱芯元智高管龚惠民入局物理AI，成立观界启策",
+      "url": "https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
+      "snippet": "<p>在当下的具身行业中，家庭陪伴、工厂搬运、物流分拣，是创业者切入最多的场景，有没有可能还有一些不为人知的场景，潜藏着巨大需求？</p><p>检验检测或许是一个。</p><p>这个行业的人力结构，决定了它对自动化有着刚性需求：实验室里最耗人的环节，不是仪器分析，而是分析之前的样品前处理——过滤、消解、稀释、定容。这些过程重复、琐碎、容易出错。</p><p>过去几年，检验检测行业并非没有尝试过自动",
+      "published": "Tue, 01 Dec 2026 17:46:00 +0800",
+      "weight": 4
+    },
+    {
+      "source": "雷锋网",
+      "title": "八百年甲路伞，搭上拼多多进村的快递车",
+      "url": "https://www.leiphone.com/category/industrynews/zNxc5OYs9FcWtkv2.html",
+      "snippet": "",
+      "published": "",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+      "url": "https://36kr.com/p/4093529413730819?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261201/v2_e7c12909fc7b463892f5c57070b2fe66@6301044_oswg119322oswg1080oswg720_img_000?x-oss-process=image/format,jpg/interlace,1\" />",
+      "published": "2026-12-01 18:34:32  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "具身智能，先落在轮子上 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4093524118422281?f=rss",
+      "snippet": "<p>2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。</p>\n  <p>今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐",
+      "published": "2026-12-01 18:58:21  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "从行业出发，43位商业大咖给出的关键词背后是怎样的2026｜WISE2026商业之王",
+      "url": "https://36kr.com/p/4093557312029188?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261201/v2_9d6d8bad64c643ffb11a12a9bafd3a34@6301044_oswg60222oswg1080oswg294_img_000?x-oss-process=image/format,jpg/interlace,1\" /><",
+      "published": "2026-12-01 19:02:04  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "对话《星布谷地》丨最有活人感的生活模拟游戏要来了？",
+      "url": "https://36kr.com/p/4093515614880514?f=rss",
+      "snippet": "<p>文丨果脯</p>\n  <p>今早，米哈游新作《星布谷地》正式开启预下载。同步放出的，还有产品团队长达30分钟的幕后纪录片。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261201/v2_944e67e5b9264ea19ad35e0cb9782159@6202862_oswg62465",
+      "published": "2026-12-01 19:11:26  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "币安的 AI 会劝人少交易吗？我们在曼谷问了何一",
+      "url": "https://36kr.com/p/4093116375368201?f=rss",
+      "snippet": "<p>11月28日，在曼谷的一场媒体群访中，36氪问了币安联合创始人、联席CEO何一一个问题：假如对一个用户最有利的选择是少交易，甚至不交易，币安的AI会给出这样的建议吗？如果这意味着平台要少收手续费，公司靠哪些产品规则或考核指标，确保用户利益优先？</p>\n  <p>何一从利润谈起。她说，行业有红利的时候，利润自然高，等竞争成熟，利润就会变薄。她算的是另一笔账。平台有足够多的用户，哪怕从每个人身",
+      "published": "2026-12-01 20:38:25  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "科氪 | 科技“领”听自由，华为举办2026音频创新技术沟通会",
+      "url": "https://36kr.com/p/4093776689545991?f=rss",
+      "snippet": "<p>11月30日，华为音频在广州1963艺术中心，举办了创新技术沟通会。以“科技‘领’听自由”为主题，围绕影音娱乐、AI生产力、听力健康三大场景，揭秘背后的技术体系。以涵盖“芯、传、声、算”的悦彰音质，融合卓越的降噪和连接体验，配合耳边AI智能体，和听力健康功能，推动耳机从听音工具向个人智能感知入口持续进阶。</p>\n  <p class=\"image-wrapper\"><img src=\"ht",
+      "published": "2026-12-01 22:45:08  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布",
+      "url": "https://36kr.com/p/4094325003567625?f=rss",
+      "snippet": "<h2>今日热点导览</h2>\n  <ul>\n   <li>中国石油、宇树科技等在雄安成立具身智能科技公司，注册资本4800万</li>\n   <li>外交部：中方决定将对法国等49国单方面免签政策延长至2028年12月31日</li>\n   <li>客服回应耐克官方奥莱店将关闭</li>\n   <li>英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空</li>\n   ",
+      "published": "2026-12-02 08:02:59  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "中金：全球能源市场有望走向供应冲击后的再平衡",
+      "url": "https://36kr.com/newsflashes/4094335602574081?f=rss",
+      "snippet": "36氪获悉，中金公司研报称，受供应风险溢价支撑，今年能源板块领涨商品市场；内部比较看，天然气相对油、煤比价已升至历史高位，油煤比价偏高、但仍处历史正常区间。展望2027年，中金认为全球能源市场有望走向供应冲击后的再平衡，背后既受国内外能源供给同步恢复的驱动，也是油煤气比价均值回归的结果。全球能源价格在出清外部风险溢价的同时，或有望确认更高的内生底部支撑。",
+      "published": "2026-12-02 08:24:29  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "大宗商品迎超跌修复，不同品种后市走势或分化",
+      "url": "https://36kr.com/newsflashes/4094336073122563?f=rss",
+      "snippet": "近期，大宗商品市场回暖，此前集中抛售的阴霾有所消散。从龙头商品表现来看，国际金价一度重返3700美元/盎司上方，银价一度逼近45美元/盎司，伦敦金属交易所（LME）三个月期铜、布伦特原油期货价格也双双自低位显著反弹。业内人士表示，前期超跌后的空头回补、AI交易恐慌情绪缓解、美联储加息预期已被市场充分计价等因素共同推动了本轮大宗商品行情回暖。不过，价格回升并不意味着上涨趋势就此确立，当前市场运行逻辑",
+      "published": "2026-12-02 08:26:57  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "可灵AI携手杜比，首次将杜比视界引入AI视频生成平台",
+      "url": "https://36kr.com/newsflashes/4094349732872706?f=rss",
+      "snippet": "36氪获悉，12月1日晚，可灵AI宣布与杜比合作，全球范围内率先将杜比视界引入AI视频生成工作流程。目前，海外地区用户可以通过Kling 4.0生成杜比视界视频，呈现更耀眼的亮部，更深邃的暗部，更丰富的色彩以及更生动的画面细节。此番合作，也将AI视频创作从创意表达进一步推向高品质视觉呈现，让更多创作者享用先进HDR影像科技，为AI内容迈向优质画质体验打开新空间。",
+      "published": "2026-12-02 08:27:55  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "AI算力建设催生高端电子树脂需求，多家上市公司抛扩产计划",
+      "url": "https://36kr.com/newsflashes/4094336791118593?f=rss",
+      "snippet": "梳理发现，11月以来，道生天合、同宇新材、圣泉集团等上市公司接连抛出扩产或产业链延伸计划，一场围绕高频高速电子树脂的产能竞赛正加速铺开。扩产的底气来自需求的兑现。电子树脂是覆铜板三大主材之一，承担粘结增强与介电性能调节的双重功能，其性能直接决定覆铜板能否适配AI服务器的高速信号传输需求。业内认为，人工智能（AI）算力建设作为长周期产业趋势，碳氢、聚苯醚等高端树脂需求将随服务器平台迭代持续升级，头部",
+      "published": "2026-12-02 08:28:40  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "11月份私募机构调研偏爱电子、机械设备和医药生物三大行业",
+      "url": "https://36kr.com/newsflashes/4094337249821189?f=rss",
+      "snippet": "私募排排网数据显示，11月份，共有868家私募机构参与A股公司调研活动，合计调研2924次，覆盖499只个股。从调研方向看，电子、机械设备和医药生物三大行业（申万一级行业）合计获得私募机构调研1681次，占此类机构总调研次数的57.49%；合计覆盖208只个股，占覆盖个股总数的41.68%。（证券日报）",
+      "published": "2026-12-02 08:30:09  +0800",
+      "weight": 1
+    },
+    {
+      "source": "量子位",
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "snippet": "全球AI前沿研究，又盯上了游戏",
+      "published": "Tue, 01 Dec 2026 00:33:12 +0000",
+      "weight": 1
+    },
+    {
+      "source": "量子位",
+      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "url": "https://www.qbitai.com/2026/12/514038.html",
+      "snippet": "不必从头训模型",
+      "published": "Tue, 01 Dec 2026 00:40:23 +0000",
+      "weight": 1
+    }
+  ],
+  "source_stats": {
+    "OpenAI-News": 2,
+    "Google-AI-Blog": 2,
+    "TheVerge-AI": 10,
+    "TechReview-AI": 8,
+    "LastWeekInAI": 1,
+    "MarkTechPost": 3,
+    "SebastianRaschka": 0,
+    "TheGradient": 0,
+    "HuggingFace-Blog": 6,
+    "HackerNews": 5,
+    "HackerNews-DeepSeek": 8,
+    "HackerNews-Kimi": 8,
+    "HackerNews-Qwen": 8,
+    "HackerNews-Grok": 8,
+    "HackerNews-xAI": 8,
+    "ArXiv-cs.AI": 0,
+    "量子位": 10,
+    "雷锋网": 13,
+    "钛媒体": 15,
+    "36氪": 15,
+    "InfoQ中文": 15,
+    "掘金": 15,
+    "199IT": 15
+  },
+  "dedup": {
+    "intl": {
+      "before": 77,
+      "after": 72
+    },
+    "cn": {
+      "before": 98,
+      "after": 94
+    }
+  }
+}
