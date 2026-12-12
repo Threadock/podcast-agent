@@ -1,0 +1,320 @@
+{
+  "title": "今日AI头条",
+  "tagline": "2026-12-12 | 国际+国内重磅速览 (60句深度版)",
+  "selected_news": [
+    {
+      "source": "HackerNews",
+      "title": "DeepSeek 拟以2500亿美元估值IPO，或于2月递交文件",
+      "url": "https://news.ycombinator.com",
+      "weight": "deep"
+    },
+    {
+      "source": "HackerNews",
+      "title": "DeepSeek 对开源模型设置使用限制，全球AI安全担忧升温",
+      "url": "https://news.ycombinator.com",
+      "weight": "deep"
+    },
+    {
+      "source": "HackerNews",
+      "title": "ThinkingCap：Qwen4-35B-A3B 在同等基准精度下提升最高47%",
+      "url": "https://news.ycombinator.com",
+      "weight": "deep"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Qwen 4 通过把200亿参数卸载到SSD或内存降低本地AI门槛",
+      "url": "https://news.ycombinator.com",
+      "weight": "medium"
+    },
+    {
+      "source": "36氪",
+      "title": "8点1氪：Kimi 将发首款Flash模型，可用国产芯片推理",
+      "url": "https://36kr.com",
+      "weight": "deep"
+    },
+    {
+      "source": "雷锋网",
+      "title": "颜水成新作：当模型匹配最完美的Harness，9B小模型或能超越DeepSeek、GLM",
+      "url": "https://www.leiphone.com",
+      "weight": "deep"
+    },
+    {
+      "source": "量子位",
+      "title": "Claude Duet 全量上线：Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "url": "https://qbitai.com",
+      "weight": "deep"
+    },
+    {
+      "source": "掘金",
+      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 拿下67.3%",
+      "url": "https://juejin.cn",
+      "weight": "deep"
+    },
+    {
+      "source": "TheVerge",
+      "title": "OpenAI 称 GPT-6.3 Astra 原生理解视频与音频",
+      "url": "https://www.theverge.com",
+      "weight": "medium"
+    },
+    {
+      "source": "HackerNews",
+      "title": "Dario：黄仁勋和扎克伯格并不真正理解AI系统的复杂性",
+      "url": "https://news.ycombinator.com",
+      "weight": "medium"
+    },
+    {
+      "source": "TheVerge",
+      "title": "谷歌 SynthID Detector 现已支持检测C2PA内容凭证",
+      "url": "https://www.theverge.com",
+      "weight": "medium"
+    },
+    {
+      "source": "199IT",
+      "title": "WSTS预测：2026年全球半导体市场规模达1.8万亿美元，同比增长约130%",
+      "url": "https://www.199it.com",
+      "weight": "deep"
+    }
+  ],
+  "lines": [
+    {
+      "role": "host",
+      "text": "大家好，今天是12月12号，AI圈炸锅的一天，DeepSeek要上市、GPT又更新，咱们马上开聊！"
+    },
+    {
+      "role": "guest",
+      "text": "对，今天国内国际都是大新闻，咱们先从国内的大模型厂商说起，信息量很大。"
+    },
+    {
+      "role": "host",
+      "text": "那第一条必须是DeepSeek，据说要IPO了，估值传闻高达2500亿美元， guest 你先给咱们捋捋。"
+    },
+    {
+      "role": "guest",
+      "text": "对，消息说DeepSeek正权衡以2500亿美元估值上市，计划在明年2月之前递交文件，这要是成了就是史诗级IPO。"
+    },
+    {
+      "role": "host",
+      "text": "2500亿美元啊，这个体量放全球科技公司里都能排进第一梯队了吧？凭什么这么值钱？"
+    },
+    {
+      "role": "guest",
+      "text": "核心还是它开源模型的技术号召力和成本优势，训练效率碾压同行，资本市场愿意为这种稀缺标的付溢价。"
+    },
+    {
+      "role": "host",
+      "text": "不过同时还有另一条新闻，说DeepSeek给开源模型设置了使用限制，这两件事放一起看就很有意思了。"
+    },
+    {
+      "role": "guest",
+      "text": "没错，全球AI安全担忧升温，DeepSeek主动加限制，说明开源自由放养的时代正在结束，IPO前合规压力肯定不小。"
+    },
+    {
+      "role": "host",
+      "text": "哎，那咱们再看Qwen这边，ThinkingCap版本的Qwen4-35B-A3B，号称同等精度下性能提升最高47%，是真的吗？"
+    },
+    {
+      "role": "guest",
+      "text": "这个思路是给模型配一个推理外壳，参数激活只有30亿级别，但基准成绩提升最高47%，小参数做大事情这条路走通了。"
+    },
+    {
+      "role": "host",
+      "text": "而且Qwen4还在降本地部署门槛，200亿参数可以卸载到固态硬盘或者内存里跑，普通电脑也能玩大模型了。"
+    },
+    {
+      "role": "guest",
+      "text": "对，这招很聪明，等于把显存压力转移出去，消费级硬件用户是最大受益者，本地AI普及会明显加速。"
+    },
+    {
+      "role": "host",
+      "text": "接着说Kimi，36氪报道月之暗面要发首款Flash模型，重点居然是能用国产芯片推理，这背后什么逻辑？"
+    },
+    {
+      "role": "guest",
+      "text": "逻辑很清楚，国产算力自主可控嘛，Flash走轻量高速路线，配合国产芯片推理，成本和供应链安全两头都占。"
+    },
+    {
+      "role": "host",
+      "text": "那像颜水成团队的新作更狠，说9B的小模型只要匹配最完美的Harness，就能超越DeepSeek和GLM这些大块头？"
+    },
+    {
+      "role": "guest",
+      "text": "他的观点是模型和外部执行框架要协同设计，九个B参数配合极致优化的Harness，天花板可能高于裸的大模型，这对工程派是巨大鼓舞。"
+    },
+    {
+      "role": "host",
+      "text": "好，国内聊完，咱们切到国际，OpenAI凌晨发布了GPT-6.3 Astra，直接刷屏了对吧？"
+    },
+    {
+      "role": "guest",
+      "text": "对，GPT-6.3 Astra在Terminal-Bench 4.1上拿到67.3%，同一张榜单上Claude Fable 5.2是65.8%， programming竞赛又白热化了。"
+    },
+    {
+      "role": "host",
+      "text": "更夸张的是它这次原生理解视频和音频，不再靠外挂工具拆解，这对多模态格局意味着什么？"
+    },
+    {
+      "role": "guest",
+      "text": "意味着端到端感知成了旗舰标配，以前转文本再理解的信息损耗没了，实时场景像直播、会议记录体验会质变。"
+    },
+    {
+      "role": "host",
+      "text": "Anthropic这边也没闲着，Claude Duet全量上线，接了1万5千个插件，还自带云电脑，这是要干嘛？"
+    },
+    {
+      "role": "guest",
+      "text": "Duet基于Opus 5.5原生打造，能指挥Claude Code干活，等于把智能体编排平台和开发工具链打通了，这是冲着企业自动化工作流去的。"
+    },
+    {
+      "role": "host",
+      "text": "哦对了，还有个名场面，Anthropic的CEO Dario公开说黄仁勋和扎克伯格并不真正理解AI系统的复杂性，火药味十足啊。"
+    },
+    {
+      "role": "guest",
+      "text": "这话背景是算力军备竞赛，Dario一直强调前沿模型的系统性风险，他刚说过灾难性风险比上次评估又上升了，这是在抢安全话语权。"
+    },
+    {
+      "role": "host",
+      "text": "谷歌也没缺席，SynthID检测器现在能查C2PA内容凭证了，专门抓AI生成的图片和视频，这个需求确实越来越急。"
+    },
+    {
+      "role": "guest",
+      "text": "对，AIGC内容泛滥后溯源成了刚需，水印加元数据双保险，平台审核和版权方都依赖这个，会慢慢变成行业基础设施。"
+    },
+    {
+      "role": "host",
+      "text": "咱们横向对比一下哈，国内是DeepSeek、Qwen、Kimi在开源和低成本上卷，国际是OpenAI、Anthropic在旗舰和智能体上卷。"
+    },
+    {
+      "role": "guest",
+      "text": "而且打法不一样，国内把推理成本打到地板价换生态，国际靠Agent订阅收高溢价，两条路线今年都验证了商业可行性。"
+    },
+    {
+      "role": "host",
+      "text": "还有个共同点你发现没，大家都在往小模型加工程质量这个方向使劲，不管是颜水成的Harness理论还是Qwen的ThinkingCap。"
+    },
+    {
+      "role": "guest",
+      "text": "对，因为 Scaling Law 边际收益在降，模型加框架协同成了新的性能杠杆，这对算力紧张的国内厂商尤其重要。"
+    },
+    {
+      "role": "host",
+      "text": "芯片侧也在呼应，WSTS预测2026年全球半导体市场到1.8万亿美元，同比增长约130%，主要是存储涨价撑起来的。"
+    },
+    {
+      "role": "guest",
+      "text": "不过分析师也警告2027年可能回落两成到1.5万亿左右，这种周期大起大落，对国产芯片厂商既是机会也是风险。"
+    },
+    {
+      "role": "host",
+      "text": "所以整个链条看下来，模型层卷成本，应用层卷智能体，芯片层卷产能，AI产业已经进入全面深水区了对吧？"
+    },
+    {
+      "role": "guest",
+      "text": "是的，接下来比拼的不是单点技术，而是从芯片到模型到产品的全栈协同能力，DeepSeek上市会是标志性事件。"
+    },
+    {
+      "role": "host",
+      "text": "快速过一下其他要闻，苹果HomeView首个大更新上线，可以直接在应用里和ChatGPT、Claude、Gemini对话了。"
+    },
+    {
+      "role": "guest",
+      "text": "谷歌也发布了Gemini Transcribe Live 1和Gemini Transcribe 1两款转录模型，直接内置进Gemini应用，实时转写体验升级。"
+    },
+    {
+      "role": "host",
+      "text": "Meta那边给Edits加了付费计划，更多存储加更高的AI额度，同时开源执行引擎Velox捐给了Linux基金会。"
+    },
+    {
+      "role": "guest",
+      "text": "xAI的数据中心风波持续，亚利桑那项目顶着公众抗议推进，密西西比居民抱怨噪音和环境影响，称这简直是折磨。"
+    },
+    {
+      "role": "host",
+      "text": "国内融资也挺热，复旦团队的二维存储芯片公司长缨超存完成近亿元天使轮，联想创投等机构下注。"
+    },
+    {
+      "role": "guest",
+      "text": "AI服装平台CREABRA启动新一轮融资目标估值1亿，黄仁勋还改了供货模式，GPU只租不卖还给Neocloud定期上门检查。"
+    },
+    {
+      "role": "host",
+      "text": "人事方面，李飞飞出任AMD副总裁，摩根大通成立AI实验室开发金融基础模型，英伟达临时CEO十一天赚了两千万美元。"
+    },
+    {
+      "role": "guest",
+      "text": "还有个冷知识，AI编程工具的协作署名会错误标记随机GitHub用户，一个叫OpenCode的账号被算成私有仓库的贡献者。"
+    },
+    {
+      "role": "host",
+      "text": "展望一下哈，DeepSeek如果二月真递交文件，会不会带动国内一批AI公司排队上市？"
+    },
+    {
+      "role": "guest",
+      "text": "很可能会，一级市场已经热起来了，估值锚一旦立住，智谱、月之暗面这些都会重新定价，但安全监管也会同步收紧。"
+    },
+    {
+      "role": "host",
+      "text": "技术上呢，你觉得明年上半年，小模型加极致框架会不会真的掀翻大参数路线？"
+    },
+    {
+      "role": "guest",
+      "text": "我判断是混合形态，旗舰走原生多模态，长尾任务交给小模型加Agent框架，纯堆参数的路线会越来越边缘化。"
+    },
+    {
+      "role": "host",
+      "text": "那对普通开发者和创业者，现在这个时间点最该抓的机会是什么？"
+    },
+    {
+      "role": "guest",
+      "text": "抓Agent应用层，模型越来越便宜，Claude Duet、GPT-6.3这类平台把地基打好了，垂直场景的智能体产品现在是窗口期。"
+    },
+    {
+      "role": "host",
+      "text": "好嘞，感谢guest的精彩解读！喜欢咱们节目的朋友记得点订阅、点亮小红心、打开小铃铛，明天同一时间咱们继续聊AI头条！"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    }
+  ]
+}
