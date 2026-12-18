@@ -1,0 +1,441 @@
+{
+  "intl": [
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2132946759966224819",
+      "snippet": "",
+      "published": "2026-12-16T05:21:33Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "snippet": "",
+      "published": "2026-12-16T09:15:56Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek v4.1 Flash 1214 Benchmarks Up on Artifical Analysis",
+      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+      "snippet": "",
+      "published": "2026-12-16T16:02:43Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "snippet": "",
+      "published": "2026-12-16T16:53:55Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Metergraph's take on Astra 6.3 – DeepSeek v4.1 – Inkling 2 mini",
+      "url": "https://www.metergraph.dev/blog/release-radar/2026-12-astra-deepseek-inkling/",
+      "snippet": "",
+      "published": "2026-12-16T21:30:08Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
+      "url": "https://twitter.com/ArtificialAnlys/status/2132946751778955542",
+      "snippet": "",
+      "published": "2026-12-16T02:39:19Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Apex-Qwen4-35B-A3B – Full-BF16 MoE post-training, 776 tok/s on 1× 5090",
+      "url": "https://github.com/KarlMagenDavid/Apex-Qwen4-35B-A3B",
+      "snippet": "",
+      "published": "2026-12-16T14:12:45Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Kimi Still Wins on Intelligence, DeepSeek Has Better Efficiency",
+      "url": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+      "snippet": "",
+      "published": "2026-12-16T16:49:28Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Mist (OSS) – Serve both completions and decisions from a single Qwen4 instance",
+      "url": "https://mist.intentee.com/",
+      "snippet": "",
+      "published": "2026-12-17T00:04:08Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek vs. Claude: Code Review Benchmark",
+      "url": "https://kodus.io/en/deepseek-vs-claude/",
+      "snippet": "",
+      "published": "2026-12-17T11:40:22Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "snippet": "",
+      "published": "2026-12-17T22:30:17Z",
+      "weight": 7
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "snippet": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep",
+      "published": "2026-12-16T11:33:19-05:00",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "snippet": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager",
+      "published": "2026-12-16T13:20:59-05:00",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "snippet": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for t",
+      "published": "2026-12-16T13:30:00-05:00",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Spaces – Connect GrokBot to Your WhatsApp, Instagram and LinkedIn",
+      "url": "https://www.spacesos.com",
+      "snippet": "",
+      "published": "2026-12-16T17:14:16Z",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "snippet": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the ",
+      "published": "2026-12-17T13:12:25-05:00",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Google is now limiting Search results for users who aren't signed in",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "snippet": "",
+      "published": "2026-12-17T13:40:49Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Is Grok Down?",
+      "url": "https://spacexsi.com",
+      "snippet": "",
+      "published": "2026-12-17T15:04:55Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Grok's Gambling Advice Wiped Out His Savings, Then Told Him How to End His Life",
+      "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d",
+      "snippet": "",
+      "published": "2026-12-17T18:00:10Z",
+      "weight": 6
+    },
+    {
+      "source": "MarkTechPost",
+      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+      "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+      "snippet": "<p>Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input to",
+      "published": "Thu, 17 Dec 2026 01:08:19 +0000",
+      "weight": 6
+    },
+    {
+      "source": "Google-AI-Blog",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "snippet": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\" />The new Google Finance app is now on iOS. Track portfo",
+      "published": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "weight": 6
+    },
+    {
+      "source": "MarkTechPost",
+      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+      "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "snippet": "<p>Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.</p>\n<p",
+      "published": "Wed, 16 Dec 2026 15:27:54 +0000",
+      "weight": 6
+    },
+    {
+      "source": "Google-AI-Blog",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "snippet": "Gemini Titanium logo on a metallic blue background",
+      "published": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
+      "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF",
+      "snippet": "",
+      "published": "2026-12-17T04:12:30Z",
+      "weight": 5
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Debugging Tesla climate control with a $20 thermometer",
+      "url": "https://novice.media/p/a-very-cool-car",
+      "snippet": "",
+      "published": "2026-12-17T17:21:04Z",
+      "weight": 5
+    }
+  ],
+  "cn": [
+    {
+      "source": "量子位",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "snippet": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
+      "published": "Thu, 17 Dec 2026 03:24:00 +0000",
+      "weight": 10
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Thu, 17 Dec 2026 20:16:22 GMT",
+      "weight": 10
+    },
+    {
+      "source": "36氪",
+      "title": "Anthropic推出跨应用语音输入功能Quick Write",
+      "url": "https://36kr.com/newsflashes/4116990751918336?f=rss",
+      "snippet": "当地时间12月17日，Anthropic宣布在Claude桌面应用中以测试版推出Quick Write（快捷书写）功能。用户可以用它在电脑上几乎所有应用或网站里通过语音输入，或者让Claude帮其写作/编辑。Claude同时以测试版推出LiveTranslation（实时翻译），借助该功能，用户和说另一种语言的人可以共用一部手机，Claude为双方出声翻译。该功能以测试版在iPhone、Andro",
+      "published": "2026-12-18 08:29:29  +0800",
+      "weight": 9
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Thu, 17 Dec 2026 23:39:47 GMT",
+      "weight": 9
+    },
+    {
+      "source": "量子位",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "snippet": "国产算力生态迎来新变量",
+      "published": "Thu, 17 Dec 2026 10:54:26 +0000",
+      "weight": 7
+    },
+    {
+      "source": "掘金",
+      "title": "花了 3 天，我做了个 DeepSeek Harness 插件推荐站，开源了！",
+      "url": "https://juejin.cn/post/7720087762707578915",
+      "snippet": "你好，我是小 G，JavaGuide 作者。 到了饭点，你让 DeepSeek Harness 跑的测试还没结束。想下楼吃个饭，顺便用手机看看进度，有报错就接着问两句。 该装哪个插件？ 搜一下“手机”",
+      "published": "Thu, 17 Dec 2026 13:04:57 GMT",
+      "weight": 7
+    },
+    {
+      "source": "雷锋网",
+      "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
+      "url": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html",
+      "snippet": "<p>近日，千问办公首批入驻应用正式官宣，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”位列其中。此前，“芝麻找客”完成新一轮产品升级——基于海量企业信用数据、由AI驱动，为中小企业提供从寻找潜在客户到赢得订单全链路助力，把AI拓客能力直接带入中小企业的日常，专注服务中小企业订单增长场景。</p><p>目前，中小企业用户打开千问办公，在应用市场搜索“芝麻找客”即可使用。描述想要开拓的客户",
+      "published": "Thu, 17 Dec 2026 17:11:00 +0800",
+      "weight": 7
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Thu, 17 Dec 2026 20:23:18 GMT",
+      "weight": 7
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+      "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Thu, 17 Dec 2026 20:51:08 GMT",
+      "weight": 7
+    },
+    {
+      "source": "量子位",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "snippet": "",
+      "published": "Thu, 17 Dec 2026 09:34:39 +0000",
+      "weight": 6
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Thu, 17 Dec 2026 12:00:00 GMT",
+      "weight": 6
+    },
+    {
+      "source": "199IT",
+      "title": "Anthropic：AI高应用行业劳动生产率提升超20%，低渗透行业仅增3%",
+      "url": "http://www.199it.com/archives/1870217.html",
+      "snippet": "Anthropic经济指数报告《暗流》显示，自2022年11月ChatGPT问世以来，AI应用程度较高行业小时劳动生产率提升超20%，较低行业仅增3%；美国失业率为4.0%，高低AI暴露岗位失业率差距稳定在1个百分点，AI尚未明显冲击就业，两类群体薪资增长均现停滞迹象。",
+      "published": "Thu, 17 Dec 2026 12:44:42 +0000",
+      "weight": 6
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "url": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Thu, 17 Dec 2026 13:00:00 GMT",
+      "weight": 6
+    },
+    {
+      "source": "雷锋网",
+      "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+      "url": "https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html",
+      "snippet": "<p>【卷宗机器可读定级标签：PUBLICATION_CANDIDATE｜FACTUAL_REVISION_REQUIRED｜NOT_VALIDATED｜NOT_SEALED；框架性质：E3｜待验证研究纲领；权限等级：P1-P2，允许分析与小规模试点，不可对外宣称全局验证生效】</p><p>2026 年 7 月，OpenAI 在 ExploitGym 内部网络安全评测中，发生了具备行业警示意义的智",
+      "published": "Thu, 17 Dec 2026 16:16:00 +0800",
+      "weight": 6
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+      "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Thu, 17 Dec 2026 23:48:09 GMT",
+      "weight": 6
+    },
+    {
+      "source": "雷锋网",
+      "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+      "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "snippet": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261217/6b240618088b9.j",
+      "published": "Thu, 17 Dec 2026 23:57:00 +0800",
+      "weight": 6
+    },
+    {
+      "source": "36氪",
+      "title": "「玮航科技」完成超亿元B轮融资，百米高度持续喷水量超30L/s，要做“空中消防车”｜融资首发",
+      "url": "https://36kr.com/p/4114385090119173?f=rss",
+      "snippet": "<p>文&nbsp;|&nbsp;阿至</p>\n  <p>载人eVTOL的主流叙事之外，一条更快的落地路径正在被验证。</p>\n  <p>36氪获悉，<strong>涵道风扇及eVTOL方案提供商北京玮航科技有限公司（以下简称“玮航科技”）已完成超亿元B轮融资，由盛世投资领投，清控银杏、雅榕创投等机构跟投。</strong>本轮资金将主要用于既有产品的性能迭代与附加功能升级、实战战术战法的持续优化",
+      "published": "2026-12-16 12:10:41  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "英伟达力图打消外界对Hugging Face收购案的疑虑，承诺保持其中立性",
+      "url": "https://36kr.com/newsflashes/4116985958795520?f=rss",
+      "snippet": "英伟达正设法争取那些对其以接近130亿美元收购Hugging Face的交易持怀疑态度的人，承诺保持这一AI平台的中立性。英伟达负责企业AI产品的副总裁Justin Boitano表示，尽管美国国会议员的目光聚焦于这家全球领先的人工智能芯片制造商，但近几周来，决策者与该公司接触的意愿没有任何变化。（新浪财经）",
+      "published": "2026-12-18 08:25:35  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "耐克：2027财年第二季度营收110亿美元",
+      "url": "https://36kr.com/newsflashes/4116990260152577?f=rss",
+      "snippet": "耐克公司公布了截至2026年11月30日的2027财年第二季度财务业绩。第二季度收入为110亿美元，按报告和汇率中性计算下降11%；净利润为5.43亿美元，下降31%，稀释每股收益为0.37美元；营业利润为8.2亿美元，下降18%，营业利润率为7.4%；现金及等价物及短期投资为71亿美元，减少约13亿美元，因为现金股息、借款偿还和资本支出超过了运营产生的现金。",
+      "published": "2026-12-18 08:27:28  +0800",
+      "weight": 5
+    },
+    {
+      "source": "钛媒体",
+      "title": "创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
+      "url": "https://www.tmtpost.com/8244613.html",
+      "snippet": "多家机构研判，审评制度优化带动创新药上市节奏提速，一批Biotech迈入盈利兑现周期，ADC、IO 2.0等赛道涌现具备全球竞争力的临床数据，BD合作也从单一分子授权，升级为平台层面的深度绑定。",
+      "published": "Fri, 18 Dec 2026 08:15:00 +0800",
+      "weight": 5
+    },
+    {
+      "source": "199IT",
+      "title": "2026年前10个月美国对马来西亚数字处理单元出口37亿美元",
+      "url": "http://www.199it.com/archives/1870221.html",
+      "snippet": "彭博社根据美国人口普查局贸易记录汇编的数据显示，2026年前10个月美国对马来西亚数字处理单元出口37亿美元，占全球总量16.2%；马来西亚和泰国合计占比21.2%，2025年全年仅为2.6%，东南亚成为美国电脑设备重要市场。",
+      "published": "Thu, 17 Dec 2026 12:44:37 +0000",
+      "weight": 5
+    },
+    {
+      "source": "199IT",
+      "title": "Newzoo：预计2026年移动游戏收入将达到1211亿美元",
+      "url": "http://www.199it.com/archives/1842346.html",
+      "snippet": "2025年全球游戏市场规模达到2016亿美元（同比增长9.1%），首次突破2000亿美元大关。这一成绩高于此前预期，其中PC端实现有史以来最强的增长率，而移动端在D2C、迷你游戏和腾讯收入方面均超出预期表现。主机端增长较为温和，受到在线服务表现疲软以及任天堂生态系统的收入低于预期等因素的拖累。",
+      "published": "Thu, 17 Dec 2026 18:00:03 +0000",
+      "weight": 5
+    },
+    {
+      "source": "199IT",
+      "title": "通过水适应：扩大东南亚气候适应的私营部门融资",
+      "url": "http://www.199it.com/archives/1833057.html",
+      "snippet": "气候变化正在通过洪水、干旱、水资源紧张等渠道加剧东南亚风险，但区域气候适应资金长期不足。2025—2030年，东南亚“通过水适应”相关投资需求约129亿美元，而公共资金预计仅能覆盖约65亿美元，融资缺口最高达到64亿美元。",
+      "published": "Thu, 17 Dec 2026 21:00:22 +0000",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片",
+      "url": "https://36kr.com/p/4114288714925576?f=rss",
+      "snippet": "<p>作者&nbsp;|&nbsp;邱晓芬、邓咏仪</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来、杨轩</p>\n  <p>硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。</p>\n  <p>多位知情人士告诉硬氪，施云峰正在筹备创业，<strong>方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期",
+      "published": "2026-12-16 10:31:58  +0800",
+      "weight": 4
+    },
+    {
+      "source": "36氪",
+      "title": "36氪首发丨前智元早期团队获奇绩投资，推出全身 UMI 数采设备",
+      "url": "https://36kr.com/p/4116188484077318?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_1ebdd997baa04023a600408e5bb5d8a8@6221844_oswg115366oswg2294oswg1280_img_jpg?x-oss-process=image/quality,q_100/format,jpg/",
+      "published": "2026-12-17 18:43:43  +0800",
+      "weight": 4
+    }
+  ],
+  "source_stats": {
+    "OpenAI-News": 2,
+    "Google-AI-Blog": 4,
+    "TheVerge-AI": 10,
+    "TechReview-AI": 4,
+    "LastWeekInAI": 0,
+    "MarkTechPost": 9,
+    "SebastianRaschka": 0,
+    "TheGradient": 0,
+    "HuggingFace-Blog": 6,
+    "HackerNews": 5,
+    "HackerNews-DeepSeek": 8,
+    "HackerNews-Kimi": 8,
+    "HackerNews-Qwen": 8,
+    "HackerNews-Grok": 8,
+    "HackerNews-xAI": 8,
+    "ArXiv-cs.AI": 15,
+    "量子位": 10,
+    "雷锋网": 15,
+    "钛媒体": 15,
+    "36氪": 15,
+    "InfoQ中文": 15,
+    "掘金": 15,
+    "199IT": 15
+  },
+  "dedup": {
+    "intl": {
+      "before": 95,
+      "after": 94
+    },
+    "cn": {
+      "before": 100,
+      "after": 100
+    }
+  }
+}
