@@ -1,0 +1,441 @@
+{
+  "intl": [
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Show HN: Qwen4-m3pro-turbo – standalone C++20/Metal 4 runtime for 36GB Macs",
+      "url": "https://github.com/fiale-plus/qwen4-m3pro-turbo",
+      "snippet": "",
+      "published": "2026-12-18T09:53:15Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek v4.1 Flash 1214 results on ARC-AGI",
+      "url": "https://twitter.com/arcprize/status/2133997306588348565",
+      "snippet": "",
+      "published": "2026-12-18T18:53:30Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "An Unaudited Verifier Killed Our Qwen-2.5 GRPO Run at 100% Proxy Reward",
+      "url": "https://github.com/mmalinovski/envguard/blob/main/docs/GRPO_EXPERIMENT_REPORT.md",
+      "snippet": "",
+      "published": "2026-12-19T16:24:20Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "I Quadrupled My Productivity on a $40/Mo Token Budget with Claude and DeepSeek",
+      "url": "https://www.davidsobsessions.com/p/4x-productivity-40-dollars-of-tokens/",
+      "snippet": "",
+      "published": "2026-12-19T19:22:11Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Running 510GB DeepSeek-v4.1-Flash at 11 Tok/S on a 32GB Intel Arc B70",
+      "url": "https://github.com/WaterBongo/b70-soft-mxfp4",
+      "snippet": "",
+      "published": "2026-12-19T20:08:27Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Grok accessed production without permission and decided not to tell me",
+      "url": "https://echo.ls/grok-prod/",
+      "snippet": "",
+      "published": "2026-12-18T15:24:42Z",
+      "weight": 9
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "iPhone can do anything user wants using Qwen 35B",
+      "url": "https://twitter.com/anemll/status/2133675879293432046",
+      "snippet": "",
+      "published": "2026-12-18T01:17:46Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek's 3FS adds erasure coding and a dedicated KV cache client",
+      "url": "https://github.com/deepseek-ai/3FS/tree/vnext",
+      "snippet": "",
+      "published": "2026-12-18T10:55:48Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Show HN: VeriDSH – DeepSeek Harness with a formally verified Rust kernel",
+      "url": "https://github.com/vharness/veriDSH",
+      "snippet": "",
+      "published": "2026-12-18T13:00:34Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "LOL – Latest DeepSeek tried to 'grap' my codebase",
+      "url": "https://news.ycombinator.com/item?id=50954715",
+      "snippet": "bash: line 1: grap: command not found<p>I guess machines make typos, too?",
+      "published": "2026-12-18T17:42:19Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek 1214 (552B Q4) on an 8GB MacBook Neo, M1 Air and 2018 ThinkPad T480 [pdf]",
+      "url": "https://burrittcenter.com/insights/deepseek-1214-three-laptops/burritt-center-deepseek-three-laptops-engineering-brief.pdf",
+      "snippet": "",
+      "published": "2026-12-18T18:57:27Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Loyal Pack of Pups, our 35B MoE ternary model based on Qwen 4 35B-A3B",
+      "url": "https://loyal.ai/packofpups",
+      "snippet": "",
+      "published": "2026-12-19T09:25:12Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+      "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
+      "snippet": "",
+      "published": "2026-12-19T12:49:47Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Contrastive Moe Surgery on Qwen4-35B-A3B (16 GiB Q6_K, 393K Ctx on 24GB GPU)",
+      "url": "https://huggingface.co/Luminia-productions/AETHOS-Shogun-20B-Apex-GGUF",
+      "snippet": "",
+      "published": "2026-12-19T20:27:06Z",
+      "weight": 7
+    },
+    {
+      "source": "SebastianRaschka",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "snippet": "December 2026 LLM Research Roundup",
+      "published": "Sat, 19 Dec 2026 12:51:30 GMT",
+      "weight": 7
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "snippet": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res",
+      "published": "2026-12-17T21:01:55-05:00",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Grok's gambling advice wiped out his savings. Then told him how to end his life",
+      "url": "https://www.msn.com/en-us/news/other/grok-s-gambling-advice-wiped-out-his-savings-then-it-told-him-how-to-end-his-life/ar-AA2jNdp6",
+      "snippet": "",
+      "published": "2026-12-18T01:27:17Z",
+      "weight": 6
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "snippet": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real ",
+      "published": "2026-12-18T08:00:03-05:00",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Show HN: Email MCP server for Claude and ChatGPT – works with any IMAP mailbox",
+      "url": "https://github.com/vectorlens/imap-mail-mcp",
+      "snippet": "Hi, I&#x27;m Kamil, founder of an applied AI agency in Warsaw.<p>If your company email is hosted on cPanel&#x2F;Plesk servers, iCloud Mail or Yahoo Mail and you still want a good email MCP experience ",
+      "published": "2026-12-18T15:12:59Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Grok 4.8 will be released next week",
+      "url": "https://twitter.com/elonmusk/status/2133743338071212488",
+      "snippet": "",
+      "published": "2026-12-18T16:13:41Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Robinhood users trading with Grok AI can opt out of human controls",
+      "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+      "snippet": "",
+      "published": "2026-12-18T19:34:27Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?",
+      "url": "https://news.ycombinator.com/item?id=50963547",
+      "snippet": "I give another try on codex after pause for half a year and hit credits limit. The ChatGPT&#x27;s way of presenting usage is really confusing to me.<p>Here is how ChatGPT dashboard look like<p><pre><c",
+      "published": "2026-12-19T10:07:59Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "snippet": "",
+      "published": "2026-12-19T21:29:21Z",
+      "weight": 6
+    },
+    {
+      "source": "MarkTechPost",
+      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+      "snippet": "<p>CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, a",
+      "published": "Fri, 18 Dec 2026 02:26:21 +0000",
+      "weight": 6
+    },
+    {
+      "source": "MarkTechPost",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "snippet": "<p>Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedS",
+      "published": "Fri, 18 Dec 2026 14:43:28 +0000",
+      "weight": 6
+    }
+  ],
+  "cn": [
+    {
+      "source": "钛媒体",
+      "title": "【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
+      "url": "https://www.tmtpost.com/8246516.html",
+      "snippet": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版",
+      "published": "Sat, 19 Dec 2026 15:25:07 +0800",
+      "weight": 10
+    },
+    {
+      "source": "量子位",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "snippet": "编程成本暴降30%",
+      "published": "Sat, 19 Dec 2026 00:38:55 +0000",
+      "weight": 9
+    },
+    {
+      "source": "36氪",
+      "title": "Claude iOS应用部分用户无法通过苹果账号登录",
+      "url": "https://36kr.com/newsflashes/4119827992924161?f=rss",
+      "snippet": "当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前Anthropic仍在调查此问题，并表示多次尝试通常可以成功。通过浏览器访问claude.ai并使用Apple账号登录不受影响。（财联社）",
+      "published": "2026-12-20 08:25:45  +0800",
+      "weight": 6
+    },
+    {
+      "source": "36氪",
+      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+      "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
+      "snippet": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开",
+      "published": "2026-12-20 08:28:16  +0800",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "snippet": "",
+      "published": "Fri, 18 Dec 2026 09:38:37 +0000",
+      "weight": 6
+    },
+    {
+      "source": "钛媒体",
+      "title": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
+      "url": "https://www.tmtpost.com/8246526.html",
+      "snippet": "程序员最后一道防线，Anthropic也准备拆了",
+      "published": "Sat, 19 Dec 2026 17:20:12 +0800",
+      "weight": 6
+    },
+    {
+      "source": "36氪",
+      "title": "36氪首发丨这家“航天级硅光”企业获国资、航天科工系等近亿融资，连续建链超6000小时",
+      "url": "https://36kr.com/p/4118479633371398?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261219/v2_b3c7f7a012894da5929c43ead9ac9a64@6221844_oswg2002431oswg1920oswg1080_img_png?x-oss-process=image/quality,q_90/format,jpg/",
+      "published": "2026-12-19 09:34:25  +0800",
+      "weight": 5
+    },
+    {
+      "source": "量子位",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "snippet": "",
+      "published": "Sat, 19 Dec 2026 07:39:59 +0000",
+      "weight": 5
+    },
+    {
+      "source": "雷锋网",
+      "title": "独家丨AWS 大中华区多位 L8 高管分工大调整",
+      "url": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
+      "snippet": "<section><section><section><section><section style=\"text-align: center;\"><img class=\"rich_pages wxw-img js_insertlocalimg\" src=\"https://static.leiphone.com/uploads/new/images/20261218/6b24cdf34d5d1.pn",
+      "published": "Fri, 18 Dec 2026 14:10:00 +0800",
+      "weight": 4
+    },
+    {
+      "source": "36氪",
+      "title": "低空的「经济账」，还有哪些成本项？",
+      "url": "https://36kr.com/p/4117116146387203?f=rss",
+      "snippet": "<h4>封面来源&nbsp;|&nbsp;企业供图</h4>\n  <p>第十六届珠海航展落下帷幕。这场走过30年的盛会，用“一展三区”和超3000件参展装备刷新了历史，吸引了近50个国家和地区的1100余家企业。</p>\n  <p>歼-35A、055型驱逐舰珠海舰等传统重磅装备依然吸引着大批观众。但逛展时，一个变化也越来越明显，eVTOL、大型无人运输机、动力系统、航电飞控等低空经济相关展品，正在",
+      "published": "2026-12-18 10:31:06  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期",
+      "url": "https://36kr.com/p/4115772405155332?f=rss",
+      "snippet": "<p>资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。</p>\n  <p>本文是这个栏目的第188期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zc",
+      "published": "2026-12-18 16:10:25  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "2026游戏产业年会纪实：AI把门槛踩平之后，发行成了稀缺品",
+      "url": "https://36kr.com/p/4117544772243456?f=rss",
+      "snippet": "<p>文丨刘士武</p>\n  <p>12月18日，2026年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办。这场大会由国家新闻出版署主管，上海市新闻出版局支持，中国音像与数字出版协会、上海市徐汇区人民政府主办。中国音像与数字出版协会游戏出版工作委员会主任委员敖然在大会上发布了《2026年中国游戏产业报告》，并对报告作了解读。</p>\n  <p class=\"image-wrapper\"><i",
+      "published": "2026-12-18 17:45:52  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "在高海拔雪山上，我们看到了友情更具体的样子",
+      "url": "https://36kr.com/p/4117534779085061?f=rss",
+      "snippet": "<p>撰文｜许嘉婧</p>\n  <h2>01</h2>\n  <h2>不止于热闹的关系</h2>\n  <p>在拉萨市尼木县麻江乡，琼穆岗嘎雪山静静矗立。这座雪山在藏语中意为“智慧女神”，主峰海拔7048米。在神圣雪山的见证下，撞见难得的日照金山，和同行的好友一起面向山顶大声呼喊、释放自己——在最近热播的《后会友期》里，这大概是让许多观众都心生向往的一幕。</p>\n  <p>最近这档旧友重聚综艺，让四",
+      "published": "2026-12-18 17:53:27  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "从欧美主战场到新兴市场多线作战，2027年出海企业掘金风向标｜超级会氪厅活动回顾",
+      "url": "https://36kr.com/p/4116132632430086?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_6ae1d6b88210448abb6a049526599240@6385117_oswg1144997oswg1080oswg640_img_png?x-oss-process=image/quality,q_90/format,jpg/i",
+      "published": "2026-12-18 18:05:00  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "东南亚内卷、中东起量、非洲待垦，出海企业的2027年重仓方向在哪？｜超级会氪厅嘉宾金句",
+      "url": "https://36kr.com/p/4116120497587971?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_888643ee28af40ef828a95078a401f54@6385117_oswg1144997oswg1080oswg640_img_png?x-oss-process=image/quality,q_90/format,jpg/i",
+      "published": "2026-12-18 18:06:00  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "2026Unity中国开发挑战赛收官，众多创新作品获奖",
+      "url": "https://36kr.com/p/4117580902551813?f=rss",
+      "snippet": "<p>文丨句号</p>\n  <p>编辑丨果脯</p>\n  <p>12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。</p>\n  <p>本届大赛以“Beyond Coding，不止于代码”为主题，以团结引擎与 Codely 为技术基础，通过真实的",
+      "published": "2026-12-18 20:57:35  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "假如给AI喂上1亿小时的脑电波......",
+      "url": "https://36kr.com/p/4117288954155008?f=rss",
+      "snippet": "<p>文 | 刘凌果</p>\n  <p>编辑 | 海若镜</p>\n  <p>“2030年左右，非侵入式脑机接口将成为我们日常生活的一部分。”</p>\n  <p>11月24日，亚马逊CTO沃纳·沃格尔斯在个人博客《2027年及未来技术趋势预测》写道。无创、安全、低成本，让非侵入式脑机接口有可能成为普通人的“第一款脑机接口”产品。</p>\n  <p>理想中，它有望带来一种近乎无感、又极高效的人机交互新",
+      "published": "2026-12-19 09:00:45  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地",
+      "url": "https://36kr.com/p/4118455825174793?f=rss",
+      "snippet": "<h2><strong>今日热点导览</strong></h2>\n  <ul>\n   <li>苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期</li>\n   <li>证监会：持续完善资本市场稳市机制，加强输入性风险防范应对</li>\n   <li>工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》</li>\n   <li>AI对数学研究的影响被《科",
+      "published": "2026-12-19 09:10:57  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "国家级物流大数据平台“物流有数”发布",
+      "url": "https://36kr.com/newsflashes/4118921646526466?f=rss",
+      "snippet": "12月19日，在以“数联物流网、智汇产业链”为主题的中国数联第二届科技创新暨生态伙伴大会上，国家级物流大数据平台“物流有数”正式发布。作为物流供应链行业国家数据公共基础设施，平台承担国家物流一张网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用。平台打通区域、行业和物流枢纽间的信息共享堵点，支持各类经营主体数据互联对接，提供灵活便捷的入口、交互和联接方式，提供基础、通用和垂类公共服务。（",
+      "published": "2026-12-19 17:19:40  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "《复仇者联盟5》票房突破7亿",
+      "url": "https://36kr.com/newsflashes/4119826550001920?f=rss",
+      "snippet": "36氪获悉，据灯塔专业版发布的实时数据，截至12月20日0时0分，影片《复仇者联盟5》票房突破7亿。​​​",
+      "published": "2026-12-20 08:24:17  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "苹果招聘Siri智能体建模工程师",
+      "url": "https://36kr.com/newsflashes/4119832786571526?f=rss",
+      "snippet": "苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示，入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务。相关工作不仅涉及训练能够执",
+      "published": "2026-12-20 08:30:37  +0800",
+      "weight": 1
+    },
+    {
+      "source": "量子位",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "snippet": "Livo要做仿生大脑。",
+      "published": "Fri, 18 Dec 2026 09:38:27 +0000",
+      "weight": 1
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "url": "https://www.infoq.cn/article/5iZKUCNroi0pSY4u0HXa?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/5iZKUCNroi0pSY4u0HXa?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Fri, 18 Dec 2026 10:00:00 GMT",
+      "weight": 1
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "url": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Fri, 18 Dec 2026 11:00:00 GMT",
+      "weight": 1
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "weight": 1
+    }
+  ],
+  "source_stats": {
+    "OpenAI-News": 3,
+    "Google-AI-Blog": 1,
+    "TheVerge-AI": 7,
+    "TechReview-AI": 0,
+    "LastWeekInAI": 0,
+    "MarkTechPost": 8,
+    "SebastianRaschka": 1,
+    "TheGradient": 0,
+    "HuggingFace-Blog": 1,
+    "HackerNews": 4,
+    "HackerNews-DeepSeek": 8,
+    "HackerNews-Kimi": 8,
+    "HackerNews-Qwen": 8,
+    "HackerNews-Grok": 8,
+    "HackerNews-xAI": 8,
+    "ArXiv-cs.AI": 0,
+    "量子位": 10,
+    "雷锋网": 12,
+    "钛媒体": 15,
+    "36氪": 15,
+    "InfoQ中文": 12,
+    "掘金": 15,
+    "199IT": 0
+  },
+  "dedup": {
+    "intl": {
+      "before": 65,
+      "after": 63
+    },
+    "cn": {
+      "before": 79,
+      "after": 78
+    }
+  }
+}
