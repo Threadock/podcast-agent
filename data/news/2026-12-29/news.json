@@ -1,0 +1,441 @@
+{
+  "intl": [
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "snippet": "",
+      "published": "2026-12-27T22:55:25Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek operations engineer Liu Shengyu on progress in 2026",
+      "url": "https://rentry.co/nx6trqkd",
+      "snippet": "",
+      "published": "2026-12-28T23:33:15Z",
+      "weight": 10
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Mistral's training opt-out skips some Vibe models, including DeepSeek",
+      "url": "https://www.reddit.com/r/MistralAI/comments/1yuf16d/psa_mistrals_training_opt_out_doesnt_cover_half/",
+      "snippet": "",
+      "published": "2026-12-27T08:30:54Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "snippet": "",
+      "published": "2026-12-28T01:49:16Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "Show HN: Run DeepSeek Harness (AI agent) locally in a browser tab",
+      "url": "https://miuagent.com/",
+      "snippet": "",
+      "published": "2026-12-28T18:48:26Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "snippet": "",
+      "published": "2026-12-28T19:51:59Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Qwen4's Hunt for the Amulet of Yendor",
+      "url": "https://nethack.balsa.info/",
+      "snippet": "",
+      "published": "2026-12-28T20:42:20Z",
+      "weight": 7
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
+      "url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview",
+      "snippet": "Room builder &#x2F; sloppy game engine &#x2F; template repository to build similar stuff (all gotchas so far documented in AGENTS.md): <a href=\"https:&#x2F;&#x2F;github.com&#x2F;guiprav2&#x2F;tsukuru\"",
+      "published": "2026-12-27T07:31:46Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Ask HN: How are you spending your 2x Claude usage?",
+      "url": "https://news.ycombinator.com/item?id=51081948",
+      "snippet": "Anthropic has doubled usage limits on paid Claude plans until January 3:\nhttps:&#x2F;&#x2F;support.claude.com&#x2F;en&#x2F;articles&#x2F;19096155-holiday-2026-usage-promotion<p>What are you building w",
+      "published": "2026-12-28T04:41:05Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Crashes on a Louisiana road grown by 3k% since Meta data center construction",
+      "url": "https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+      "snippet": "",
+      "published": "2026-12-28T09:12:32Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Show HN: Turnkey self hosted Muse/Grokbot",
+      "url": "https://briglia.dev/apps",
+      "snippet": "Hermes is great, but Grokbot and Muse beat it hands down for simplicity. Friction in setting up a good memory, remote access via phone, fundamental MCPs, transcription... is making people compromise o",
+      "published": "2026-12-28T14:41:46Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+      "url": "https://github.com/SOCRAMbt/AI-OFFICE",
+      "snippet": "",
+      "published": "2026-12-28T20:02:54Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+      "url": "https://noricli.dev",
+      "snippet": "nori CLI is an open source Rust project, with easily decomposed crates, able to orchestrate any agent, running Claude, Codex, Antigravity, Grok, Pi, etc.<p>Any agent that supports ACP works well with ",
+      "published": "2026-12-28T22:26:21Z",
+      "weight": 6
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "MediKids: Universal Healthcare for Kids [pdf]",
+      "url": "https://www.kim.senate.gov/wp-content/uploads/2026/12/MediKids-Act_One-Pager_20261201.pdf",
+      "snippet": "",
+      "published": "2026-12-27T01:51:37Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "snippet": "",
+      "published": "2026-12-27T09:16:39Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "Made a free pour-over app (iOS / web)",
+      "url": "https://news.ycombinator.com/item?id=51072731",
+      "snippet": "Wanted a timer right next to my recipe when I brew, and since I&#x27;m a developer anyway I figured I&#x27;d build one myself. I know there are already plenty of pour-over apps out there, I just wante",
+      "published": "2026-12-27T11:29:18Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Akin – First Item Similarity Comparison Game",
+      "url": "https://akin-puzzle.akindev.workers.dev/",
+      "snippet": "",
+      "published": "2026-12-27T12:40:50Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Qwen",
+      "title": "\"I Went to the Microsoft Excel World Championship\"",
+      "url": "https://www.patreon.com/philedwardsinc/posts/i-went-to-excel-179437513",
+      "snippet": "",
+      "published": "2026-12-27T14:32:18Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Gravity fractals showing effects similar to 3-body problem [video]",
+      "url": "https://www.youtube.com/watch?v=LavXSS5Xtbg",
+      "snippet": "",
+      "published": "2026-12-27T15:40:53Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "AI agent swarm and a terminated 18-year family YouTube archive",
+      "url": "https://channel-recovery.apps.grok.bot",
+      "snippet": "",
+      "published": "2026-12-27T16:40:43Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "url": "https://news.ycombinator.com/item?id=51076681",
+      "snippet": "Has anyone else run into this issue?<p>Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.<p>It first claims this is just ",
+      "published": "2026-12-27T18:26:01Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "WhoSpoke – Open-source macOS meeting recorder with local voiceprints",
+      "url": "https://github.com/toxic-johann/whospoke",
+      "snippet": "",
+      "published": "2026-12-27T20:18:44Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Grok",
+      "title": "NASA Goes Picking for SR-71 Parts at Museums as Signs of Blackbird Revival Grow",
+      "url": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request",
+      "snippet": "",
+      "published": "2026-12-27T21:12:22Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-xAI",
+      "title": "Zero-float cross-ISA LoRA across x86-64,CUDA sm_89, and Apple Silicon (0 FP)",
+      "url": "https://www.alexpruteanu.cloud/blog/kingfisher-synapse-git-zero-float-lora/",
+      "snippet": "",
+      "published": "2026-12-27T22:41:24Z",
+      "weight": 1
+    },
+    {
+      "source": "HackerNews-Kimi",
+      "title": "KISI – An open single-file model format with conformance kits",
+      "url": "https://github.com/boybarley/kisi-format",
+      "snippet": "",
+      "published": "2026-12-28T00:44:01Z",
+      "weight": 1
+    }
+  ],
+  "cn": [
+    {
+      "source": "钛媒体",
+      "title": "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》",
+      "url": "https://www.tmtpost.com/8255807.html",
+      "snippet": "零跑汽车成为首个年销量超过100万辆的新势力车企；据报台积电2027年涨价方案确定：先进制程涨5-10%；谷歌将更新生成式AI禁止使用政策，防范模型被用于破解广泛使用的加密方案；人工智能法草案提请全国人大常委会会议初次审议；国家药监局：制定实施好破局开路的“十项措施”，将所有中药创新药注册申请全部纳入优先审评；《汽车行业“十五五”技术标准体系建设方案》发布；工信部发布公开征求《中小企业划型标准规定",
+      "published": "Tue, 29 Dec 2026 07:20:00 +0800",
+      "weight": 9
+    },
+    {
+      "source": "量子位",
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "url": "https://www.qbitai.com/2026/12/519877.html",
+      "snippet": "6天时间，从弱BSD干到强BSD",
+      "published": "Mon, 28 Dec 2026 00:37:34 +0000",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "snippet": "巨头集体拉闸",
+      "published": "Mon, 28 Dec 2026 07:32:44 +0000",
+      "weight": 6
+    },
+    {
+      "source": "钛媒体",
+      "title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
+      "url": "https://www.tmtpost.com/8254939.html",
+      "snippet": "随着西方圣诞节到来，预示着一年一度的年终盘点季正式拉开帷幕。",
+      "published": "Mon, 28 Dec 2026 19:40:33 +0800",
+      "weight": 6
+    },
+    {
+      "source": "量子位",
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "url": "https://www.qbitai.com/2026/12/519838.html",
+      "snippet": "7款在研，1款上市，搭建肾病新药矩阵",
+      "published": "Sun, 27 Dec 2026 11:05:09 +0000",
+      "weight": 6
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Sun, 27 Dec 2026 20:21:43 GMT",
+      "weight": 6
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+      "snippet": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "published": "Sun, 27 Dec 2026 20:26:01 GMT",
+      "weight": 6
+    },
+    {
+      "source": "36氪",
+      "title": "红杉押注，MirroS累计完成超亿美元融资：用代码重写物理世界｜智能涌现首发",
+      "url": "https://36kr.com/p/4131289995912713?f=rss",
+      "snippet": "<p><strong>文｜邓咏仪</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>Coding到底能不能表征整个世界？这是过去一年里，MirroS创始人刘芳甫被投资人挑战得最多的问题。</p>\n  <p>但他的回答始终没变：“Coding就是这个世界在很长一段时间内最终极的表达形态。”</p>\n  <p>世界模型、RSI是今年基础模型侧最火热的",
+      "published": "2026-12-28 10:47:50  +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "硬氪首发丨WonderMind获数百万美元A轮融资，出海印尼做“线下小班+AI课后辅导”",
+      "url": "https://36kr.com/p/4131608376600067?f=rss",
+      "snippet": "<p>本文约3700字，建议阅读9分钟</p>\n  <p>作者&nbsp;|&nbsp;李佳彦</p>\n  <p>编辑&nbsp;| 彭孝秋</p>\n  <p><strong>硬氪获悉，东南亚教育科技公司WonderMind已于近日完成数百万美元A轮融资，本轮投资方包括东南亚投资机构及个人投资人，ATM Capital等老股东持续加注。本轮资金将主要用于线下学习中心网络拓展、AI技术研发及应用。<",
+      "published": "2026-12-28 16:14:24  +0800",
+      "weight": 5
+    },
+    {
+      "source": "钛媒体",
+      "title": "印度拿240亿美元买船，想换日韩一座船厂",
+      "url": "https://www.tmtpost.com/8254994.html",
+      "snippet": "印度造船业崛起，韩国造船业就会衰落吗？",
+      "published": "Mon, 28 Dec 2026 19:40:30 +0800",
+      "weight": 5
+    },
+    {
+      "source": "钛媒体",
+      "title": "仁信新材上市三年半再融资，押注光学PMMA突围",
+      "url": "https://www.tmtpost.com/8255771.html",
+      "snippet": "短期内公司的业绩还指望不上新的投资项目。",
+      "published": "Mon, 28 Dec 2026 21:13:27 +0800",
+      "weight": 5
+    },
+    {
+      "source": "36氪",
+      "title": "在平安夜，聊聊创业、增长和自由｜Page0 Table Vol.01",
+      "url": "https://36kr.com/p/4131260652283399?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261228/v2_0f428948160c4871b3695b73f2457bb2@6438729_oswg1008415oswg1080oswg810_img_000?x-oss-process=image/format,jpg/interlace,1\" /",
+      "published": "2026-12-28 10:17:00  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "半年500场，黑客松正在发生什么变化？｜Live Notes",
+      "url": "https://36kr.com/p/4131273553077769?f=rss",
+      "snippet": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261228/v2_d654808a00f14cdea1397fa2b7d5c563@6438729_oswg176073oswg1080oswg720_img_000?x-oss-process=image/format,jpg/interlace,1\" />",
+      "published": "2026-12-28 10:30:19  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "优必选联合茉莉奶白，落地全球首家具身智能机器人茶饮旗舰店｜最前线",
+      "url": "https://36kr.com/p/4131369112790528?f=rss",
+      "snippet": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>12月28日，茉莉奶白与优必选合作的具身智能机器人茶饮旗舰店正式开业，用户可在现场体验机器人迎宾、点单、表演、互动、制茶等服务。这是人形机器人从展台演示走向线下消费门店日常运营的一次落地尝试。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsos",
+      "published": "2026-12-28 12:06:15  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "跟着蚂蚁国际下南洋，中国公司已经出海到这一步了？",
+      "url": "https://36kr.com/p/4131610053699073?f=rss",
+      "snippet": "<p>在马来西亚怡保，一家店的柜台上摆着一张二维码，但不是付钱的码，而是省钱的码。</p>\n  <p>这趟跟随蚂蚁国际走访马来西亚，见了那么多收款码，偏偏是这张让我们印象最深。</p>\n  <p>后来，蚂蚁国际Alipay+ 马来西亚国家经理陈翠雯特意讲起它的用处。其实只要游客扫码进去，就可以选自己常用的电子钱包，顺便看看有什么优惠可领。</p>\n  <p class=\"image-wrapper",
+      "published": "2026-12-28 16:13:53  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "字节番茄系版图再扩大，海内外短剧业务完成整合",
+      "url": "https://36kr.com/p/4131651264226823?f=rss",
+      "snippet": "<p><strong>作者&nbsp;|&nbsp;兰杰</strong></p>\n  <p><strong>编辑&nbsp;|&nbsp;乔芊</strong></p>\n  <p>36氪获悉，近日TikTok旗下短剧业务已经整合进“番茄系”（包含番茄小说、红果短剧等在内的业务），与红果短剧等并列，原TikTok短剧业务负责人陈是向张超汇报。被整合的产品主要是短剧App PineDrama、站内小",
+      "published": "2026-12-28 16:53:29  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "科氪 | 同档最耐摔的手机，OPPO 正式发布新一代耐用传奇 A7 Ultra",
+      "url": "https://36kr.com/p/4131885737567744?f=rss",
+      "snippet": "<p><strong>2026 年 12 月 24 日，中国 · 深圳 </strong>—— OPPO&nbsp;A&nbsp;系列再添一员，全新一代「耐用传奇」OPPO A7 Ultra&nbsp;正式发布。作为A系列史上最强一代，A7 Ultra 升级为全新超抗摔天穹架构，搭配超抗摔晶钻玻璃、超抗摔晶纤背板，实现正反都抗摔，并在万米高空投落挑战中创造新的吉尼斯世界纪录™。续航方面，搭载 OP",
+      "published": "2026-12-28 20:51:40  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "库卡联合和意精工发布移动式多功能智能工作站，瞄准铸件后处理痛点｜最前线",
+      "url": "https://36kr.com/p/4131904196486665?f=rss",
+      "snippet": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>近日，库卡联合和意精工推出新一代移动式多功能智能工作站。产品依托库卡重载机器人硬件底座，融合和意精工AARS物理信息AI系统，面向铸件后处理，提供快速部署、模块化、可持续迭代升级的一站式解决方案。</p>\n  <p>多品种、小批量、高混合正在成为离散制造的主流生产模式，传统自动化方案随之暴露明显的结构性矛盾：工件规格多变、产线频繁",
+      "published": "2026-12-28 21:18:56  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "8点1氪丨中国境内发现针对人工智能开发环境的木马病毒；“羊了个羊”成被执行人，官方回应；人工智能法草案提请全国人大常委会初次审议",
+      "url": "https://36kr.com/p/4132535926433283?f=rss",
+      "snippet": "<h2>今日热点导览</h2>\n  <p>大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金</p>\n  <p>从开源授权到内容访问，多家公司对Anthropic设限</p>\n  <p>谷歌Gemini加密码学护栏，禁止用Gemini破解密码系统</p>\n  <p>泄密、违规做求职辅导，字节跳动三季度辞退86名员工</p>\n  <p>OpenAI四季度营收增长放缓，表现落后内部预期</p>\n  <",
+      "published": "2026-12-29 07:53:07  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "中金公司：看好乳蛋白国产替代与新质蛋白产业化两条产业与投资主线",
+      "url": "https://36kr.com/newsflashes/4132560531121929?f=rss",
+      "snippet": "36氪获悉，中金公司研报称，大食物观下，需求升级与生物制造推动中国蛋白产业加速升级。看好乳蛋白国产替代与新质蛋白产业化两条产业与投资主线：前者受益于乳业由液态奶向高附加值原料延伸，后者依托微生物发酵、细胞培养等新型生产方式，打开蛋白供给新空间。",
+      "published": "2026-12-29 08:23:55  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "电动两轮车企业年底密集上新，电摩补能配套成新竞争赛道",
+      "url": "https://36kr.com/newsflashes/4132568345142788?f=rss",
+      "snippet": "临近年底，多家电动两轮车企业密集上新，电动摩托车成为重点发力方向。部分头部企业也不再只比拼整车性能，电摩补能配套正成为新的竞争赛道。盘古智库高级研究员江瀚表示，年底头部企业集中上新，并非单纯的渠道季节性推广，而是将新品发布与年度订货会绑定，为明年一季度经销商备货和订单转化打下基础。电摩的单车溢价和利润空间明显高于普通电动自行车，企业意在提前布局明年可能出现的消费复苏窗口，铺设高毛利产品。这更像是行",
+      "published": "2026-12-29 08:25:54  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "法国财政部遭到黑客攻击",
+      "url": "https://36kr.com/newsflashes/4132565193942784?f=rss",
+      "snippet": "法国财政部周一确认，公共财政总局信息系统遭遇新一轮网络攻击。入侵发生在12月23日夜间至24日凌晨，攻击目标是用于查询法国地籍图的信息服务。公共财政总局技术团队监测到恶意活动，并采取措施阻止数据继续外泄。cadastre.gouv.fr 网站于12月24日关停。（新浪财经）",
+      "published": "2026-12-29 08:28:38  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "中信证券：预计美国于2027年2-3月将再次触及债务上限",
+      "url": "https://36kr.com/newsflashes/4132560962840067?f=rss",
+      "snippet": "36氪获悉，中信证券研报称，美国联邦政府债务持续增长，预计于2027年2-3月将再次触及债务上限，届时财政部或需采取非常规措施维持政府正常支付。与此同时，临时拨款法案将多数联邦机构资金支持延长至2027年3月19日，暂时缓解了12月政府停摆的风险。但两党围绕国防预算、医疗福利及拨款执行权限分歧明显，2027年预算谈判仍存较大不确定性，2027年3月仍面临政府停摆风险。2027财年美国财政赤字预计仍",
+      "published": "2026-12-29 08:30:17  +0800",
+      "weight": 1
+    },
+    {
+      "source": "36氪",
+      "title": "美国天然气价格创近一年来最大跌幅，天气转暖预期打压需求前景",
+      "url": "https://36kr.com/newsflashes/4132565782980355?f=rss",
+      "snippet": "美国天然气期货价格暴跌15%，创2月初以来最大跌幅，此前最新天气预报显示，未来几周气温将明显回升。通常正值取暖需求高峰期的这一时段出现异常温暖的天气，意味着取暖和发电用天然气需求将下降。这可能导致美国冬季结束时的天然气库存处于较高水平，目前库存已较五年平均水平高出6.6%。（新浪财经）",
+      "published": "2026-12-29 08:32:07  +0800",
+      "weight": 1
+    },
+    {
+      "source": "量子位",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "snippet": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "published": "Mon, 28 Dec 2026 02:58:09 +0000",
+      "weight": 1
+    }
+  ],
+  "source_stats": {
+    "OpenAI-News": 0,
+    "Google-AI-Blog": 1,
+    "TheVerge-AI": 4,
+    "TechReview-AI": 0,
+    "LastWeekInAI": 0,
+    "MarkTechPost": 7,
+    "SebastianRaschka": 0,
+    "TheGradient": 0,
+    "HuggingFace-Blog": 0,
+    "HackerNews": 3,
+    "HackerNews-DeepSeek": 5,
+    "HackerNews-Kimi": 8,
+    "HackerNews-Qwen": 8,
+    "HackerNews-Grok": 8,
+    "HackerNews-xAI": 8,
+    "ArXiv-cs.AI": 0,
+    "量子位": 10,
+    "雷锋网": 15,
+    "钛媒体": 15,
+    "36氪": 15,
+    "InfoQ中文": 14,
+    "掘金": 15,
+    "199IT": 15
+  },
+  "dedup": {
+    "intl": {
+      "before": 52,
+      "after": 51
+    },
+    "cn": {
+      "before": 99,
+      "after": 99
+    }
+  }
+}
