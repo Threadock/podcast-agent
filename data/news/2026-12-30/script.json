@@ -1,0 +1,320 @@
+{
+  "title": "今日AI头条",
+  "tagline": "2026-12-30 | 国际+国内重磅速览 (60句深度版)",
+  "selected_news": [
+    {
+      "source": "雷锋网",
+      "title": "DeepSeek 首次亮出 RSI 路线，野心已延伸至下一代模型研发",
+      "url": "https://www.leiphone.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "量子位",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡：今年来了好多华为卡，感觉在人类黄金时代",
+      "url": "https://www.qbitai.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "199IT",
+      "title": "2026办公Agent模型搭配榜出炉，DeepSeek与智谱GLM成黄金搭档",
+      "url": "https://www.199it.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "36氪",
+      "title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
+      "url": "https://www.36kr.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "36氪",
+      "title": "马斯克的未来猜想正被海淀北验证：北脑一号脑机接口进入公示阶段",
+      "url": "https://www.36kr.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "36氪",
+      "title": "玩家不按剧本走，AI游戏怎么接招？WorldOS冲上美日畅销榜",
+      "url": "https://www.36kr.com/",
+      "weight": "medium"
+    },
+    {
+      "source": "36氪",
+      "title": "Meta首席人工智能官就AI争议言论致歉",
+      "url": "https://www.36kr.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Anthropic 移除 Claude 桌面版暗中扫描用户设备的功能",
+      "url": "https://www.theverge.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Claude 办公套件：通往职场文档自动化的一步",
+      "url": "https://www.theverge.com/",
+      "weight": "medium"
+    },
+    {
+      "source": "量子位",
+      "title": "谷歌给Gemini数学能力上锁，碰三条红线直接拒答",
+      "url": "https://www.qbitai.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek Flash 1214 在 ZkSecurity 漏洞基准上超越 Mythos 5.1",
+      "url": "https://news.ycombinator.com/",
+      "weight": "medium"
+    },
+    {
+      "source": "InfoQ中文",
+      "title": "AI攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给AI",
+      "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV",
+      "weight": "medium"
+    }
+  ],
+  "lines": [
+    {
+      "role": "host",
+      "text": "早上好呀,这里是《今日AI头条》,12月30日,DeepSeek放年夜招、Meta高管道歉,咱们一起看!"
+    },
+    {
+      "role": "guest",
+      "text": "对,昨晚国内消息特别密,咱们先从DeepSeek的RSI路线说起,这可能是今天最重的一条。"
+    },
+    {
+      "role": "host",
+      "text": "雷锋网说DeepSeek首次亮出RSI路线,野心已经延伸到下一代模型研发了,这个RSI到底是啥?"
+    },
+    {
+      "role": "guest",
+      "text": "简单说就是模型自我改进研究,让AI自己去优化AI,减少人工介入,这是通往超级智能的关键路径。"
+    },
+    {
+      "role": "host",
+      "text": "那这跟他们运营工程师刘胜煜说的2026年进展能对上吗?量子位报道他拒绝大睡那篇。"
+    },
+    {
+      "role": "guest",
+      "text": "能对上,他说今年集群里来了好多华为卡,还说感觉处在人类黄金时代,算力自主化这步算是走实了。"
+    },
+    {
+      "role": "host",
+      "text": "Agent一天地上一年,这句话听着挺燃的哈,不过国产卡混集群,工程难度应该不小吧?"
+    },
+    {
+      "role": "guest",
+      "text": "确实,异构集群的通信和调度是老大难,但DeepSeek敢公开讲,说明鲲鹏昇腾生态的成熟度超出外界预期。"
+    },
+    {
+      "role": "host",
+      "text": "再看199IT那榜单,办公Agent模型搭配榜里,DeepSeek和智谱GLM成了黄金搭档?"
+    },
+    {
+      "role": "guest",
+      "text": "对,DeepSeek Flash配智谱GLM 5.3 Flash这个组合占比25.7%,排所有热门搭配第一,说明企业开始按任务混搭模型了。"
+    },
+    {
+      "role": "host",
+      "text": "这个趋势挺有意思啊,以前是押注一家模型,现在是像攒机一样挑着用?"
+    },
+    {
+      "role": "guest",
+      "text": "没错,推理用便宜Flash,复杂规划换旗舰,成本能砍一半,2026年这就是企业落地的标准玩法。"
+    },
+    {
+      "role": "host",
+      "text": "说到国产算力,36氪专访了美团大模型负责人蔡勋梁,用5万张国产卡训练,这个数字很吓人啊。"
+    },
+    {
+      "role": "guest",
+      "text": "他算过账,千亿参数要几千张卡,英伟达就行,但万亿参数得几万张,国产卡这时反而是唯一现实选项。"
+    },
+    {
+      "role": "host",
+      "text": "那换来的是什么呢?LongCat模型效果跟英伟达训练的比差距大吗?"
+    },
+    {
+      "role": "guest",
+      "text": "他说关键指标已对齐主流水平,更重要的是沉淀了一整套国产芯片训练工具链,这比单个模型值钱。"
+    },
+    {
+      "role": "host",
+      "text": "硬科技这边还有个狠的,36氪报道北脑一号植入式脑机接口进了药监局公示阶段?"
+    },
+    {
+      "role": "guest",
+      "text": "对,这是手部运动功能代偿系统,12月15日国家药监局器审中心公示,马斯克说超级智能治病,海淀北先落地了。"
+    },
+    {
+      "role": "host",
+      "text": "脑机接口从实验室走向审批,这对整个神经科技赛道意味着什么?"
+    },
+    {
+      "role": "guest",
+      "text": "意味着监管路径打通了,后面跟着的会是整批公司,清华系和产业资本都已经在中关村生命科学园布局。"
+    },
+    {
+      "role": "host",
+      "text": "游戏圈也有新物种,一款叫WorldOS的应用冲上美日谷歌商店畅销榜,它是干啥的?"
+    },
+    {
+      "role": "guest",
+      "text": "开发者设定人物和规则,玩家自由行动,AI推演后果,能打仗能恋爱综艺还能追债,游戏科学冯骥都在担心了。"
+    },
+    {
+      "role": "host",
+      "text": "倘若人人都能做出像样的游戏,创作者怎么谋生,冯骥这个担心你觉得成立吗?"
+    },
+    {
+      "role": "guest",
+      "text": "短期看AI反而放大创意人的价值,规则设计者更稀缺,但中低端外包美术和剧本岗位确实在快速消失。"
+    },
+    {
+      "role": "host",
+      "text": "好,国内聊完,咱们切到国际,Meta那位29岁的AI首席亚历山大·王道歉了?"
+    },
+    {
+      "role": "guest",
+      "text": "对,他之前在闭门会上说AI会明显超越创业者能力,还说人类愚蠢,纽约时报曝光后舆论炸锅。"
+    },
+    {
+      "role": "host",
+      "text": "他道歉的说法是断章取义,你信吗?这个信号对行业意味着什么?"
+    },
+    {
+      "role": "guest",
+      "text": "道歉是公关止损,但内容暴露了巨头真实预判:后AI社会人类不工作,这也解释了Meta为啥疯狂堆算力。"
+    },
+    {
+      "role": "host",
+      "text": "Anthropic那边也出了争议,Claude桌面版被曝暗中扫描用户设备?"
+    },
+    {
+      "role": "guest",
+      "text": "是的,那个模块会静默收集部分用户设备信息,被 backlash 之后,Anthropic已经直接移除了这个功能。"
+    },
+    {
+      "role": "host",
+      "text": "隐私红线这事,对Anthropic抢企业客户会有实质伤害吧?"
+    },
+    {
+      "role": "guest",
+      "text": "短期信任受损,不过对比OpenAI和Meta的各种争议,用户记性其实没那么好,关键是后续合规要跟上。"
+    },
+    {
+      "role": "host",
+      "text": "它同时还推出了Claude办公套件,类似谷歌Docs那种,这个怎么看?"
+    },
+    {
+      "role": "guest",
+      "text": "这是把对话变成工作流的关键一步,文档留在Claude生态里,用户的切换成本就高了,商业逻辑很清晰。"
+    },
+    {
+      "role": "host",
+      "text": "谷歌也搞了个大动作,给Gemini的数学能力上锁,碰三条红线直接拒答?"
+    },
+    {
+      "role": "guest",
+      "text": "DeepMind给Carbon和Neon两个版本加了密码分析防护,拒绝协助破解主流加密,还保留了后量子迁移和教学场景。"
+    },
+    {
+      "role": "host",
+      "text": "就是怕超强模型帮人破加密呗?这跟另一条新闻是不是能连起来看?"
+    },
+    {
+      "role": "guest",
+      "text": "对,HackerNews上DeepSeek Flash 1214在ZkSecurity漏洞基准上超过了Mythos 5.1,模型挖漏洞能力已是现实威胁。"
+    },
+    {
+      "role": "host",
+      "text": "所以思科和OpenAI才决定让AI防御AI?InfoQ那篇说攻击速度已经超过补丁速度了。"
+    },
+    {
+      "role": "guest",
+      "text": "对,人工补丁根本追不上自动化攻击,只能用Agent实时响应,攻防全面AI化是2026年安全行业的主题。"
+    },
+    {
+      "role": "host",
+      "text": "咱们把国内外放一起看,国产卡集群和谷歌给模型上锁,背后是不是同一个问题:能力越强,管控越紧?"
+    },
+    {
+      "role": "guest",
+      "text": "完全一致,算力自主解决供给,安全护栏解决风险,两边都是模型能力逼近临界点后的必然动作。"
+    },
+    {
+      "role": "host",
+      "text": "DeepSeek讲RSI,Meta讲后AI社会,感觉大家都在赌同一个未来,只是姿态不同?"
+    },
+    {
+      "role": "guest",
+      "text": "对,DeepSeek是闷头干,Meta是先喊出来,但2026年真正的分水岭是自我改进能不能跑通,谁都还没证明。"
+    },
+    {
+      "role": "host",
+      "text": "办公场景倒是已经分出胜负了,DeepSeek加GLM的混搭占比25.7%,国内厂商是不是抢到了企业市场先机?"
+    },
+    {
+      "role": "guest",
+      "text": "是的,海外还在卷Anthropic和OpenAI的办公套件,国内开源加低成本组合已经渗透进中小企业,打法更接地气。"
+    },
+    {
+      "role": "host",
+      "text": "脑机接口和AI游戏这两个非大模型方向,你觉得2027年会爆发吗?"
+    },
+    {
+      "role": "guest",
+      "text": "脑机接口审批慢但确定性高,AI游戏商业化已经验证,WorldOS这类产品明年大概率出现十亿级收入公司。"
+    },
+    {
+      "role": "host",
+      "text": "最后帮咱们听众划下重点,今天最值得盯的三件事是什么?"
+    },
+    {
+      "role": "guest",
+      "text": "第一DeepSeek的RSI进展,第二国产算力集群规模化,第三AI安全攻防军备赛,这三条会定义2027年格局。"
+    },
+    {
+      "role": "host",
+      "text": "好,进入快问快答,掘金实测Kimi K3.2 Flash,国模审美天花板实锤,速度还差一点。"
+    },
+    {
+      "role": "guest",
+      "text": "网友跑通Qwen4-35B-A3B无量化跑在4GB笔记本显卡上,小模型优化又进一截。"
+    },
+    {
+      "role": "host",
+      "text": "开源社区nori命令行工具发布,一个界面编排Claude、Codex、Grok多家Agent避免锁定。"
+    },
+    {
+      "role": "guest",
+      "text": "OpenAI新功能支持用iPhone直接开发App,编程门槛又降了一档。"
+    },
+    {
+      "role": "host",
+      "text": " ArXiv上有团队在类型论证明库中成功自动形式化了七维球面的H空间结构,数学自动化里程碑。"
+    },
+    {
+      "role": "guest",
+      "text": "黄仁勋无偿捐赠93.3万股英伟达股票,价值不菲,是真慈善不是避税操作。"
+    },
+    {
+      "role": "host",
+      "text": "方源资本25亿元估值收购精品咖啡M Stand,市盈率近15倍,消费回暖信号。"
+    },
+    {
+      "role": "guest",
+      "text": "法拉第未来宣布80合1反向拆股,保壳意味浓厚,贾跃亭又熬过一关。"
+    },
+    {
+      "role": "host",
+      "text": "展望2027,你觉得最大的黑天鹅会从哪冒出来?是模型还是监管?"
+    },
+    {
+      "role": "host",
+      "text": "我赌监管,一旦Agent大量接入企业和支付系统,各国数据和安全新规会在一年内密集落地。"
+    }
+  ]
+}
