@@ -1,0 +1,314 @@
+{
+  "title": "今日AI头条",
+  "tagline": "2026-12-31 | 国际+国内重磅速览 (60句深度版)",
+  "selected_news": [
+    {
+      "source": "InfoQ中文",
+      "title": "摩尔线程发布旗舰GPU S6000：DeepSeek跑出480 Token/s，万亿科学模型已开训",
+      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
+      "weight": "deep"
+    },
+    {
+      "source": "量子位",
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "url": "https://www.36kr.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "雷锋网",
+      "title": "Token多用2.4倍、输出费用却低64%：Kimi首款Flash模型怎么算账",
+      "url": "https://static.leiphone.com/uploads/new/images/20261230/6b34c7c82b1a5.j",
+      "weight": "deep"
+    },
+    {
+      "source": "36氪",
+      "title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
+      "url": "https://www.36kr.com/",
+      "weight": "deep"
+    },
+    {
+      "source": "36氪",
+      "title": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链",
+      "url": "https://www.36kr.com/",
+      "weight": "medium"
+    },
+    {
+      "source": "36氪",
+      "title": "前美团高管创业机器人原生平台原子跳动，完成超亿元Pre-A轮融资",
+      "url": "https://www.36kr.com/",
+      "weight": "medium"
+    },
+    {
+      "source": "HackerNews-DeepSeek",
+      "title": "DeepSeek Flash 1214在ZkSecurity漏洞基准上超越Mythos 5.1",
+      "url": "",
+      "weight": "deep"
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Anthropic移除Claude桌面端静默扫描用户设备的模块",
+      "url": "",
+      "weight": "deep"
+    },
+    {
+      "source": "HackerNews-SpaceX",
+      "title": "纽约时报曝SpaceX蒸馏Claude训练Grok编程能力",
+      "url": "",
+      "weight": "deep"
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "FBI调查谷歌Gemini代码泄露事件，黑客窃取两款新模型代码",
+      "url": "",
+      "weight": "deep"
+    },
+    {
+      "source": "TheVerge-AI",
+      "title": "Meta首席AI官称人类愚蠢，预言后AI社会人类不再工作",
+      "url": "",
+      "weight": "medium"
+    }
+  ],
+  "lines": [
+    {
+      "role": "host",
+      "text": "早安,这里是今日AI头条,12月31号,国产芯片大突破加上Claude隐私风波,今天干货超多!"
+    },
+    {
+      "role": "guest",
+      "text": "对,咱们先从国内说起,摩尔线程这条硬核消息值得展开讲讲。"
+    },
+    {
+      "role": "host",
+      "text": "摩尔线程发布了旗舰GPU S6000,号称国芯训国模,具体跑出了什么成绩?"
+    },
+    {
+      "role": "guest",
+      "text": "亮点是用它跑DeepSeek模型,推理速度达到480 Token每秒,而且万亿参数的科学模型已经在这上面开训了。"
+    },
+    {
+      "role": "host",
+      "text": "480 Token每秒是什么水平?放在国产卡里算第一梯队吗?"
+    },
+    {
+      "role": "guest",
+      "text": "对千亿级模型的单卡推理来说这已经相当能打,说明国产卡的软件栈终于跟上了,不再只是跑个演示了。"
+    },
+    {
+      "role": "host",
+      "text": "无独有偶,美团也在搞国产卡训练,他们的大模型负责人蔡勋梁刚接受了个专访,你怎么看?"
+    },
+    {
+      "role": "guest",
+      "text": "美团LongCat直接用了5万张国产卡做训练,蔡勋梁算了笔账:训千亿模型几千张卡就够,冲万亿参数就得几万张,国产卡这时候成本优势就出来了。"
+    },
+    {
+      "role": "host",
+      "text": "5万张卡啊,这说明国产算力已经不是备胎,而是主力路线了,对吧?"
+    },
+    {
+      "role": "guest",
+      "text": "没错,加上字节也表态早已完成国产卡的大规模推理和训练,国产算力闭环基本成型,这是2026年底最重要的产业信号。"
+    },
+    {
+      "role": "host",
+      "text": "模型这边,阿里发了新一代语音模型Qwen-Audio-4,听说直接登顶了?"
+    },
+    {
+      "role": "guest",
+      "text": "对,12月30号发布的Qwen-Audio-4系列,语音合成能力拿到全球第一,阿里在多模态这条线上是全面铺开了。"
+    },
+    {
+      "role": "host",
+      "text": "图像和语音都在发力,Qwen-Image-3.5之前也刚发过,阿里这是要全模态通吃啊。"
+    },
+    {
+      "role": "guest",
+      "text": "而且Qwen-Image-3.5支持100轮连续编辑、能吃10张参考图,单次千Token才1.2美分,性价比很凶。"
+    },
+    {
+      "role": "host",
+      "text": "月之暗面的Kimi也出了首款Flash模型,定价策略挺有意思的,帮大家算算账?"
+    },
+    {
+      "role": "guest",
+      "text": "有意思在于它Token用量多了2.4倍,但输出费用反而低了64%,等于用更长的思考换更便宜的总价,这是典型的小步快跑架构思路。"
+    },
+    {
+      "role": "host",
+      "text": "听起来对开发者挺友好,不过用多了会不会反而更贵?网上好像有吐槽。"
+    },
+    {
+      "role": "guest",
+      "text": "确实,海外有人抱怨DeepSeek的Flash 1214上线后额度消耗变快,价格没变但用量涨了,Flash类模型的账得按总成本算,不能只看单价。"
+    },
+    {
+      "role": "host",
+      "text": "具身智能这边也有新品,速腾聚创发了全球最小的空间相机,这东西是干嘛的?"
+    },
+    {
+      "role": "guest",
+      "text": "这款SC1只有极致小巧的体积,5毫米测深精度、30帧原生彩色加深度输出,已经进硅谷多家AI企业的供应链,直接对标机器人训练的数据采集。"
+    },
+    {
+      "role": "host",
+      "text": "资本面也热,前美团高管做的机器人平台原子跳动融资超亿元了,顺势聊聊这个赛道?"
+    },
+    {
+      "role": "guest",
+      "text": "原子跳动做机器人原生履约和调度系统,Pre-A轮超募,投资方有千方科技、鼎晖、九合,离天使轮才6个月累计破亿,资本在押注机器人基础设施。"
+    },
+    {
+      "role": "host",
+      "text": "国内聊完了,咱们切到国际,DeepSeek的Flash 1214又在安全榜上赢了一回?"
+    },
+    {
+      "role": "guest",
+      "text": "对,它在ZkSecurity的漏洞挖掘基准上超过了Mythos 5.1,零知识安全这种高难领域被中国模型拿下,含金量很高。"
+    },
+    {
+      "role": "host",
+      "text": "而且社区还把它跑在了AMD的迷你主机上,两台Strix Halo小机器就能跑v4.1-Flash,是真的能自己在家部署了。"
+    },
+    {
+      "role": "guest",
+      "text": "对,AMD的Ryzen AI Max Pro 400系列Agentic PC也官方支持了,端侧跑大模型这条路越走越宽。"
+    },
+    {
+      "role": "host",
+      "text": "接下来是今天的国际大瓜:SpaceX居然用Anthropic的Claude来训练自家的Grok?"
+    },
+    {
+      "role": "guest",
+      "text": "纽约时报爆料,SpaceX把Claude蒸馏来训练Grok的编程能力,等于对手的模型成了自己的老师,这操作在圈子里炸了锅。"
+    },
+    {
+      "role": "host",
+      "text": "更狠的后续是,SpaceX和特斯拉据说已经没法再用Anthropic的模型了,直接被封杀了吧?"
+    },
+    {
+      "role": "guest",
+      "text": "对,钛媒体证实两家已被切断了访问,这算是AI行业第一起这么高调的断供事件,模型厂商的地缘化竞争开始了。"
+    },
+    {
+      "role": "host",
+      "text": "Anthropic自己这个月也不太平,先是偷扫用户设备,现在又限制企业数据保留,怎么回事?"
+    },
+    {
+      "role": "guest",
+      "text": "Claude桌面端被发现静默收集设备信息,舆论反弹后Anthropic紧急移除了模块并道歉,同时对用Opus 5.6的企业收紧了零数据保留政策,一边道歉一边收紧,口碑很受伤。"
+    },
+    {
+      "role": "host",
+      "text": "国内开发者已经连夜换DeepSeek了,连AlphaFold2的作者都吐槽Claude会泄密,这信任危机不小啊。"
+    },
+    {
+      "role": "guest",
+      "text": "是的,谷歌之前也有个前科式的新闻,所以这次FBI都在调查Gemini代码泄露案,黑客偷走了两款新模型的代码,大厂安全防线集体拉响警报。"
+    },
+    {
+      "role": "host",
+      "text": "最后还有个暴论,Meta的AI负责人说人类愚蠢,还预言后AI社会大家不用工作了?"
+    },
+    {
+      "role": "guest",
+      "text": "29岁的亚历山大·王在私人活动上放话,说AI会明显超越创业者的能力,最终人类不再需要工作,这种言论不管你信不信,至少反映了巨头内部的真实判断。"
+    },
+    {
+      "role": "host",
+      "text": "咱们把国内国外连起来看,2026年底AI行业的主旋律到底是什么?"
+    },
+    {
+      "role": "guest",
+      "text": "两个字:分化。国内在拼国产算力闭环和性价比模型,海外在拼安全合规和生态封锁,SpaceX被断供就是分化的标志性事件。"
+    },
+    {
+      "role": "host",
+      "text": "那对小团队来说,Flash类模型普及是好事还是坏事?"
+    },
+    {
+      "role": "guest",
+      "text": "短期是好事,Kimi省64%、DeepSeek能跑在迷你主机上,门槛确实降了;但Anthropic工程负责人也警告,大模型每升级一次就有一批创业公司消失,红利和风险并存。"
+    },
+    {
+      "role": "host",
+      "text": "2027年你最盯哪个变量?"
+    },
+    {
+      "role": "guest",
+      "text": "我看三个:国产卡能不能持续放量、蒸馏训练的法律边界怎么划、以及美国国会1月3号开幕后AI监管法案的走向,都会重塑格局。"
+    },
+    {
+      "role": "host",
+      "text": "好,接下来一分钟快讯速览,咱们把剩下的要闻过一遍,别走开。"
+    },
+    {
+      "role": "guest",
+      "text": "第一条,谷歌云开源了代码图谱SpannerCG,供编程智能体通过MCP查询,官方称省50%的Token,不过第三方实测效果褒贬不一。"
+    },
+    {
+      "role": "host",
+      "text": "第二条,谷歌DeepMind给Gemini Carbon和Neon加了密码分析防护,拒绝帮忙破解主流加密算法。"
+    },
+    {
+      "role": "guest",
+      "text": "第三条,Llama社区搞了个AI模型年度投票,Kimi K3夺冠,但有意思的是Kimi自己投给了GPT-5.4,情商拉满。"
+    },
+    {
+      "role": "host",
+      "text": "第四条,谷歌又砍掉了Pixel 10上发布时大吹的Camera Coach拍照教练功能,用户收到邮件才知道。"
+    },
+    {
+      "role": "guest",
+      "text": "第五条,索尼被曝用PlayStation用户的个人数据训练AI好几个月了,上周才通知用户,争议很大。"
+    },
+    {
+      "role": "host",
+      "text": "第六条,开源神器Orca出了保姆级教程,22.4万星,一个窗口管9个AI并行干活,实测能省一半旗舰额度。"
+    },
+    {
+      "role": "guest",
+      "text": "第七条,OpenAI挑战数学界百万美元悬案,论文近八成篇幅都在创造新理论,翁家翌还放话神经网络可能只是AGI的跳板。"
+    },
+    {
+      "role": "host",
+      "text": "第八条,萨顿的学生姚恒帅创立的RL基模公司赛砥英科,完成千万级美元融资,强化学习基座模型赛道正式开卷。"
+    },
+    {
+      "role": "guest",
+      "text": "总结一下,今天的关键词是国产算力、断供和安全,三条线都会在2027年继续发酵。"
+    },
+    {
+      "role": "host",
+      "text": "对,尤其断供事件之后,模型自主可控的重要性又上了一个台阶,咱们明天继续盯。"
+    },
+    {
+      "role": "guest",
+      "text": "明年这个时候回头看,今天可能是国产AI算力被写进历史的一天,值得记住。"
+    },
+    {
+      "role": "host",
+      "text": "那今天的节目就到这儿,喜欢的话记得点赞、订阅、打开小铃铛。"
+    },
+    {
+      "role": "guest",
+      "text": "明天同一时间,咱们聊聊元旦假期AI圈的元旦大促和新模型发布预告。"
+    },
+    {
+      "role": "host",
+      "text": "下期咱们深挖OpenAI自研芯片要开卖的内幕,以及黄仁勋捐93万股英伟达股票背后的信号,明天见,拜拜!"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    },
+    {
+      "role": "host",
+      "text": "今天的内容就先聊到这。"
+    }
+  ]
+}
